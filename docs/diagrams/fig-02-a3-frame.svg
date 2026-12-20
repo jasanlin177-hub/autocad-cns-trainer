@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 542" width="1000" height="542" font-family='"Microsoft JhengHei", "Noto Sans TC", "Segoe UI", sans-serif'>
+  <defs>
+    <filter id="shadow" x="-6%" y="-6%" width="115%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 2 L 10 5 L 0 8 z" fill="#16a34a"/>
+    </marker>
+    <linearGradient id="winTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="542" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  
+    <text x="24" y="34" fill="#0f172a" font-size="17" font-weight="800">單元 0-2｜A3 圖紙範圍（LIMITS 420×297）與裝訂邊圖框（REC 25,10 → 410,287）</text>
+    <text x="24" y="54" fill="#475569" font-size="12.5">原著規格：左留裝訂邊 25mm，上／右／下各留 10mm，內框實大 385 × 277mm（bod 藍層 0.70mm）</text>
+
+    <!-- 深色工程畫布區 -->
+    <rect x="24" y="68" width="668" height="456" rx="10" fill="#0f172a" stroke="#334155"/>
+
+    <!-- A3 紙張外框 (0,0)-(420,297) -->
+    <rect x="95" y="104.8" width="537.6" height="380.2" fill="rgba(148,163,184,0.06)" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="8,5"/>
+
+    <!-- bod 藍色粗圖框 (25,10)-(410,287) -->
+    <rect x="127" y="117.6" width="492.8" height="354.6" fill="none" stroke="#38bdf8" stroke-width="3.2"/>
+
+    <!-- 右下角標題欄位置 (270,10)-(410,34) -->
+    <rect x="440.6" y="441.5" width="179.2" height="30.7" fill="rgba(250,204,21,0.16)" stroke="#facc15" stroke-width="2"/>
+    <text x="530.2" y="459.4" fill="#fde047" font-size="12" font-weight="800" text-anchor="middle">標題欄 140 × 24</text>
+
+    <!-- 座標標註圓點 -->
+    <circle cx="95" cy="485" r="4.5" fill="#94a3b8"/>
+    <text x="89" y="503" fill="#cbd5e1" font-size="11.5" font-family='"Cascadia Code", Consolas, monospace'>(0, 0)</text>
+
+    <circle cx="632.6" cy="104.8" r="4.5" fill="#94a3b8"/>
+    <text x="560.6" y="94.8" fill="#cbd5e1" font-size="11.5" font-family='"Cascadia Code", Consolas, monospace'>(420, 297)</text>
+
+    <circle cx="127" cy="472.2" r="5" fill="#38bdf8"/>
+    <text x="135" y="464.2" fill="#7dd3fc" font-size="12" font-weight="700" font-family='"Cascadia Code", Consolas, monospace'>圖框左下 (25, 10)</text>
+
+    <circle cx="619.8" cy="117.6" r="5" fill="#38bdf8"/>
+    <text x="471.79999999999995" y="135.6" fill="#7dd3fc" font-size="12" font-weight="700" font-family='"Cascadia Code", Consolas, monospace'>圖框右上 (410, 287)</text>
+
+    <!-- 裝訂邊與四邊留白尺寸標註 -->
+    <line x1="95" y1="293" x2="127" y2="293" stroke="#4ade80" stroke-width="1.6"/>
+    <text x="111" y="285.3" fill="#4ade80" font-size="12" font-weight="800" text-anchor="middle">25</text>
+    <rect x="136" y="282.8" width="84" height="22" rx="4" fill="#1e293b" stroke="#4ade80"/>
+    <text x="178.0" y="297.8" fill="#86efac" font-size="11.5" font-weight="700" text-anchor="middle">← 左裝訂邊</text>
+
+    <line x1="363.8" y1="104.8" x2="363.8" y2="117.6" stroke="#4ade80" stroke-width="1.6"/>
+    <text x="384.3" y="113.8" fill="#4ade80" font-size="11.5" font-weight="700">10</text>
+
+    <line x1="619.8" y1="293" x2="632.6" y2="293" stroke="#4ade80" stroke-width="1.6"/>
+    <text x="648" y="296.8" fill="#4ade80" font-size="11.5" font-weight="700">10</text>
+
+    <!-- 總寬 420 / 總高 297 -->
+    <line x1="95" y1="513" x2="632.6" y2="513" stroke="#4ade80" stroke-width="1.4" marker-start="url(#arrDim)" marker-end="url(#arrDim)"/>
+    <text x="363.8" y="509" fill="#4ade80" font-size="13" font-weight="800" text-anchor="middle">A3 紙寬 420 mm（內框寬 385）</text>
+
+    <line x1="59" y1="485" x2="59" y2="104.8" stroke="#4ade80" stroke-width="1.4" marker-start="url(#arrDim)" marker-end="url(#arrDim)"/>
+    <text x="51" y="293" fill="#4ade80" font-size="13" font-weight="800" text-anchor="middle" transform="rotate(-90 51 293)">A3 紙高 297 mm</text>
+
+    <!-- 右側：指令步驟與 A0~A4 圖紙對照表 -->
+    <rect x="708" y="68" width="268" height="202" rx="8" fill="#ffffff" stroke="#94a3b8" filter="url(#shadow)"/>
+    <text x="722" y="94" fill="#1e3a8a" font-size="14" font-weight="800">繪製操作指令序列</text>
+    <rect x="722" y="106" width="240" height="150" rx="5" fill="#0f172a"/>
+    <text x="732" y="128" fill="#fde047" font-size="12" font-family='"Cascadia Code", Consolas, monospace'>1. limits ↵</text>
+    <text x="732" y="148" fill="#e2e8f0" font-size="12" font-family='"Cascadia Code", Consolas, monospace'>   0,0 ↵  →  420,297 ↵</text>
+    <text x="732" y="176" fill="#38bdf8" font-size="12" font-family='"Cascadia Code", Consolas, monospace'>2. 切換圖層：bod 層</text>
+    <text x="732" y="196" fill="#fde047" font-size="12" font-family='"Cascadia Code", Consolas, monospace'>3. rec ↵</text>
+    <text x="732" y="216" fill="#e2e8f0" font-size="12" font-family='"Cascadia Code", Consolas, monospace'>   25,10 ↵ → 410,287 ↵</text>
+    <text x="732" y="242" fill="#4ade80" font-size="12" font-family='"Cascadia Code", Consolas, monospace'>4. zoom ↵  a ↵（全圖檢視）</text>
+
+    <rect x="708" y="286" width="268" height="238" rx="8" fill="#ffffff" stroke="#94a3b8" filter="url(#shadow)"/>
+    <text x="722" y="312" fill="#1e3a8a" font-size="14" font-weight="800">CNS 標準圖紙規格表</text>
+    
+        <rect x="720" y="324" width="244" height="29" fill="#e2e8f0" stroke="#cbd5e1"/>
+        <text x="732" y="343" fill="#0f172a" font-size="12" font-weight="800">規格</text>
+        <text x="774" y="343" fill="#0f172a" font-size="12" font-family='"Cascadia Code", Consolas, monospace'>長 × 寬 (mm)</text>
+        <text x="876" y="343" fill="#475569" font-size="11.5" font-weight="400">備註</text>
+      
+        <rect x="720" y="355" width="244" height="29" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="732" y="374" fill="#0f172a" font-size="12" font-weight="600">A0</text>
+        <text x="774" y="374" fill="#0f172a" font-size="12" font-family='"Cascadia Code", Consolas, monospace'>1189 × 841</text>
+        <text x="876" y="374" fill="#475569" font-size="11.5" font-weight="400">面積 1m²</text>
+      
+        <rect x="720" y="386" width="244" height="29" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="732" y="405" fill="#0f172a" font-size="12" font-weight="600">A1</text>
+        <text x="774" y="405" fill="#0f172a" font-size="12" font-family='"Cascadia Code", Consolas, monospace'>841 × 594</text>
+        <text x="876" y="405" fill="#475569" font-size="11.5" font-weight="400">對裁 A0</text>
+      
+        <rect x="720" y="417" width="244" height="29" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="732" y="436" fill="#0f172a" font-size="12" font-weight="600">A2</text>
+        <text x="774" y="436" fill="#0f172a" font-size="12" font-family='"Cascadia Code", Consolas, monospace'>594 × 420</text>
+        <text x="876" y="436" fill="#475569" font-size="11.5" font-weight="400">乙級常見</text>
+      
+        <rect x="720" y="448" width="244" height="29" fill="#fef9c3" stroke="#cbd5e1"/>
+        <text x="732" y="467" fill="#b45309" font-size="12" font-weight="800">A3</text>
+        <text x="774" y="467" fill="#0f172a" font-size="12" font-family='"Cascadia Code", Consolas, monospace'>420 × 297</text>
+        <text x="876" y="467" fill="#dc2626" font-size="11.5" font-weight="700">★ 丙級規格</text>
+      
+        <rect x="720" y="479" width="244" height="29" fill="#ffffff" stroke="#cbd5e1"/>
+        <text x="732" y="498" fill="#0f172a" font-size="12" font-weight="600">A4</text>
+        <text x="774" y="498" fill="#0f172a" font-size="12" font-family='"Cascadia Code", Consolas, monospace'>297 × 210</text>
+        <text x="876" y="498" fill="#475569" font-size="11.5" font-weight="400">一般影印紙</text>
+      
+  
+</svg>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 368" width="1000" height="368" font-family='"Microsoft JhengHei", "Noto Sans TC", "Segoe UI", sans-serif'>
+  <defs>
+    <filter id="shadow" x="-6%" y="-6%" width="115%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 2 L 10 5 L 0 8 z" fill="#16a34a"/>
+    </marker>
+    <linearGradient id="winTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="368" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  
+    <text x="24" y="34" fill="#0f172a" font-size="17" font-weight="800">單元 0-1｜圖面單位（UNITS）與系統選項（OPTIONS）關鍵設定圖解</text>
+    <text x="24" y="54" fill="#475569" font-size="12.5">確認單位為公釐 (0.00)，並設定考場必備的 D 槽自動備份、圓弧平滑度 2000 與 5 分鐘自動儲存</text>
+
+    <!-- 左：圖面單位 UNITS -->
+    
+  <g filter="url(#shadow)">
+    <rect x="24" y="72" width="344" height="276" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+    <path d="M 24 78 Q 24 72 30 72 L 362 72 Q 368 72 368 78 L 368 100 L 24 100 Z" fill="url(#winTitle)"/>
+    <text x="35" y="91" fill="#ffffff" font-size="13" font-weight="700">圖面單位（指令 UNITS）</text>
+    <rect x="344" y="78" width="16" height="16" rx="3" fill="rgba(255,255,255,0.22)"/>
+    <text x="352" y="90" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">✕</text>
+    
+      <rect x="38" y="112" width="152" height="100" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="48" y="130" fill="#1e3a8a" font-size="12" font-weight="700">長度</text>
+      <text x="48" y="154" fill="#475569" font-size="11.5">類型：十進位</text>
+      <text x="48" y="176" fill="#0f172a" font-size="11.5">精確度：</text>
+      
+  <rect x="48" y="182" width="130" height="22" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="55" y="197.5" fill="#0f172a" font-size="12" font-weight="700">0.00</text>
+  <path d="M 164 191 L 169 196 L 174 191" fill="none" stroke="#475569" stroke-width="1.5"/>
+      
+  <rect x="46" y="180" width="134" height="26" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="180" cy="180" r="11" fill="#dc2626"/>
+  <text x="180" y="184" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">1</text>
+
+      <rect x="200" y="112" width="154" height="100" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="210" y="130" fill="#1e3a8a" font-size="12" font-weight="700">角度</text>
+      <text x="210" y="154" fill="#475569" font-size="11.5">類型：十進位度數</text>
+      <text x="210" y="176" fill="#0f172a" font-size="11.5">精確度：</text>
+      
+  <rect x="210" y="182" width="132" height="22" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="217" y="197.5" fill="#0f172a" font-size="12" font-weight="700">0.00</text>
+  <path d="M 328 191 L 333 196 L 338 191" fill="none" stroke="#475569" stroke-width="1.5"/>
+      
+  <rect x="208" y="180" width="136" height="26" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="344" cy="180" r="11" fill="#dc2626"/>
+  <text x="344" y="184" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">2</text>
+
+      <rect x="38" y="222" width="316" height="74" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="48" y="242" fill="#1e3a8a" font-size="12" font-weight="700">插入比例（縮放插入內容的單位）</text>
+      
+  <rect x="48" y="254" width="294" height="26" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="55" y="271.5" fill="#0f172a" font-size="12" font-weight="700">公釐</text>
+  <path d="M 328 265 L 333 270 L 338 265" fill="none" stroke="#475569" stroke-width="1.5"/>
+      
+  <rect x="46" y="252" width="298" height="30" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="46" cy="252" r="11" fill="#dc2626"/>
+  <text x="46" y="256" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">3</text>
+
+      
+  <rect x="204" y="310" width="70" height="26" rx="4" fill="#0284c7" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="239" y="327.5" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">確定</text>
+      
+  <rect x="282" y="310" width="70" height="26" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="317" y="327.5" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">取消</text>
+    
+  </g>
+
+    <!-- 右：選項 OPTIONS 三分頁並排說明 -->
+    
+  <g filter="url(#shadow)">
+    <rect x="390" y="72" width="586" height="276" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+    <path d="M 390 78 Q 390 72 396 72 L 970 72 Q 976 72 976 78 L 976 100 L 390 100 Z" fill="url(#winTitle)"/>
+    <text x="401" y="91" fill="#ffffff" font-size="13" font-weight="700">選項（指令 OPTIONS）— 3 個必改分頁總整理</text>
+    <rect x="952" y="78" width="16" height="16" rx="3" fill="rgba(255,255,255,0.22)"/>
+    <text x="960" y="90" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">✕</text>
+    
+      <!-- 檔案 -->
+      <rect x="404" y="114" width="558" height="62" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+      <rect x="414" y="126" width="84" height="26" rx="4" fill="#dbeafe" stroke="#2563eb"/>
+      <text x="456" y="144" fill="#1d4ed8" font-size="12.5" font-weight="800" text-anchor="middle">【檔案】</text>
+      <text x="512" y="143" fill="#0f172a" font-size="12.5" font-weight="600">自動儲存檔案的位置：</text>
+      
+  <rect x="650" y="126" width="110" height="26" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="657" y="143.5" fill="#0f172a" font-size="12" font-weight="700">D:\</text>
+      
+  <rect x="648" y="124" width="114" height="30" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="648" cy="124" r="11" fill="#dc2626"/>
+  <text x="648" y="128" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">4</text>
+      <text x="774" y="144" fill="#475569" font-size="11.5">防 C 槽還原卡洗掉檔案</text>
+
+      <!-- 顯示 -->
+      <rect x="404" y="186" width="558" height="62" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+      <rect x="414" y="198" width="84" height="26" rx="4" fill="#dbeafe" stroke="#2563eb"/>
+      <text x="456" y="216" fill="#1d4ed8" font-size="12.5" font-weight="800" text-anchor="middle">【顯示】</text>
+      <text x="512" y="215" fill="#0f172a" font-size="12.5" font-weight="600">弧與圓的平滑度：</text>
+      
+  <rect x="650" y="198" width="110" height="26" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="657" y="215.5" fill="#0f172a" font-size="12" font-weight="700">2000</text>
+      
+  <rect x="648" y="196" width="114" height="30" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="648" cy="196" r="11" fill="#dc2626"/>
+  <text x="648" y="200" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">5</text>
+      <text x="774" y="216" fill="#475569" font-size="11.5">放大看圓滑順不變多邊形</text>
+
+      <!-- 開啟與儲存 -->
+      <rect x="404" y="258" width="558" height="72" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+      <rect x="414" y="274" width="84" height="26" rx="4" fill="#dbeafe" stroke="#2563eb"/>
+      <text x="456" y="292" fill="#1d4ed8" font-size="12" font-weight="800" text-anchor="middle">【開啟儲存】</text>
+      
+  <rect x="512" y="270" width="14" height="14" rx="2.5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.3"/>
+  <path d="M 515 277.2 L 518 280.5 L 523.5 273.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="533" y="281.5" fill="#1e3a8a" font-size="12.5" font-weight="700">勾選「自動儲存(A)」</text>
+      <text x="512" y="310" fill="#0f172a" font-size="12.5" font-weight="600">儲存間隔分鐘數：</text>
+      
+  <rect x="650" y="294" width="68" height="24" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="657" y="310.5" fill="#0f172a" font-size="12" font-weight="700">5</text>
+      <text x="734" y="310" fill="#0f172a" font-size="12">分鐘（等同指令 savetime 5）</text>
+      
+  <rect x="508" y="266" width="216" height="56" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="724" cy="266" r="11" fill="#dc2626"/>
+  <text x="724" y="270" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">6</text>
+    
+  </g>
+  
+</svg>

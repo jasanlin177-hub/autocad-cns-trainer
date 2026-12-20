@@ -1,0 +1,1149 @@
+/* styles.css — AutoCAD Mechanical 2027 深色教學模擬器樣式 */
+
+:root {
+  --bg-dark: #111419;
+  --bg-panel: #1b2028;
+  --bg-panel-alt: #232a35;
+  --bg-canvas: #181c22;
+  --border: #2e3746;
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+  --accent: #38bdf8;
+  --accent-strong: #0284c7;
+  --ok: #22c55e;
+  --warn: #f59e0b;
+  --danger: #ef4444;
+  --font-sans: "Microsoft JhengHei", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Cascadia Code", "Consolas", monospace;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: var(--bg-dark);
+  color: var(--text-main);
+  font-family: var(--font-sans);
+  overflow: hidden;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+}
+
+/* 頂部列 */
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 14px;
+  background: #141920;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  background: linear-gradient(135deg, #dc2626, #991b1b);
+  color: #fff;
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.brand-text strong { font-size: 14px; }
+.brand-sub { font-size: 11px; color: var(--text-muted); }
+
+.topbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: nowrap;
+}
+
+.control-group {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11.5px;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.control-group select {
+  background: var(--bg-panel-alt);
+  color: var(--text-main);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  padding: 5px 8px;
+  font-size: 12px;
+  font-family: var(--font-sans);
+}
+
+.segmented {
+  display: inline-flex;
+  background: var(--bg-panel-alt);
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.segmented button {
+  background: transparent;
+  color: var(--text-muted);
+  border: none;
+  padding: 5px 10px;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+.segmented button.active {
+  background: var(--accent-strong);
+  color: #fff;
+  font-weight: 600;
+}
+
+/* Ribbon 工具列 */
+.ribbon {
+  display: flex;
+  align-items: stretch;
+  gap: 8px;
+  padding: 6px 12px;
+  background: var(--bg-panel);
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+  overflow-x: auto;
+}
+
+.ribbon-group {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding-right: 10px;
+  border-right: 1px solid var(--border);
+}
+
+.ribbon-buttons {
+  display: flex;
+  gap: 6px;
+}
+
+.ribbon-title {
+  text-align: center;
+  font-size: 10px;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.tool-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 62px;
+  padding: 5px 7px;
+  background: var(--bg-panel-alt);
+  color: var(--text-main);
+  border: 1px solid transparent;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-family: var(--font-sans);
+}
+
+.tool-btn:hover {
+  background: #2c3545;
+  border-color: #475569;
+}
+
+.tool-btn.active {
+  background: rgba(56, 189, 248, 0.2);
+  border-color: var(--accent);
+}
+
+.tool-btn.recommended {
+  border-color: #38bdf8;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.45);
+  animation: pulseBtn 1.6s infinite;
+}
+
+@keyframes pulseBtn {
+  0%, 100% { box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.35); }
+  50% { box-shadow: 0 0 0 5px rgba(56, 189, 248, 0.65); }
+}
+
+.tool-icon { font-size: 16px; line-height: 1.1; }
+.icon-cl { color: #f87171; }
+.icon-hid { color: #38bdf8; }
+.icon-hatch { color: #94a3b8; }
+.icon-dim { color: #4ade80; }
+.icon-hole { color: #fbbf24; }
+.icon-surf { color: #facc15; }
+.tool-label { font-size: 11px; margin-top: 2px; font-weight: 600; }
+.tool-key { font-size: 9px; color: var(--text-muted); font-family: var(--font-mono); }
+
+.voice-btn {
+  padding: 5px 9px;
+  border-radius: 5px;
+  border: 1px solid var(--border);
+  background: var(--bg-panel-alt);
+  color: var(--text-muted);
+  font-size: 12px;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+.voice-btn.on {
+  background: rgba(34, 197, 94, 0.18);
+  color: #86efac;
+  border-color: #22c55e;
+  font-weight: 600;
+}
+
+.handbook-link {
+  text-decoration: none;
+  padding: 5px 8px;
+  border-radius: 5px;
+  border: 1px solid rgba(250, 204, 21, 0.45);
+  background: rgba(250, 204, 21, 0.12);
+  color: #fde047;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+.handbook-link:hover { background: rgba(250, 204, 21, 0.25); }
+
+.ribbon-right {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+}
+
+.layer-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  background: var(--bg-dark);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.layer-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #f1f5f9;
+}
+
+/* 主工作區 */
+.workspace {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.cad-area {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.canvas-wrap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  background: var(--bg-canvas);
+  cursor: crosshair;
+}
+
+#cadCanvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.viewport-tip {
+  position: absolute;
+  top: 10px;
+  left: 12px;
+  font-size: 11px;
+  color: rgba(148, 163, 184, 0.8);
+  background: rgba(17, 20, 25, 0.72);
+  padding: 4px 8px;
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.canvas-toast {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  background: rgba(20, 83, 45, 0.95);
+  color: #dcfce7;
+  border: 1px solid #22c55e;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+  z-index: 5;
+}
+
+/* 指令列 */
+.cmdline-panel {
+  background: #101419;
+  border-top: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.cmdline-log {
+  height: 66px;
+  overflow-y: auto;
+  padding: 5px 10px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.log-line { margin: 1px 0; }
+.log-cmd { color: #38bdf8; font-weight: 600; }
+.log-ok { color: #4ade80; }
+.log-warn { color: #fbbf24; }
+.log-info { color: #e2e8f0; }
+.log-muted { color: #64748b; }
+
+.cmdline-input-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-top: 1px solid #232a35;
+  background: #0d1015;
+}
+
+.cmd-prompt {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: #38bdf8;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+#cmdInput {
+  flex: 1;
+  background: #181e27;
+  color: #fff;
+  border: 1px solid #334155;
+  border-radius: 4px;
+  padding: 5px 9px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+  outline: none;
+}
+
+#cmdInput:focus {
+  border-color: var(--accent);
+}
+
+.btn-enter, .btn-esc {
+  padding: 5px 10px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--bg-panel-alt);
+  color: var(--text-main);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.btn-enter:hover { background: var(--accent-strong); border-color: var(--accent); }
+.btn-esc:hover { background: #7f1d1d; border-color: #ef4444; }
+
+/* 底部狀態列 */
+.statusbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 12px;
+  background: #141920;
+  border-top: 1px solid var(--border);
+  font-size: 11px;
+  flex-shrink: 0;
+}
+
+.coord-readout {
+  font-family: var(--font-mono);
+  color: #cbd5e1;
+}
+
+.status-toggles {
+  display: flex;
+  gap: 6px;
+}
+
+.status-btn {
+  padding: 3px 9px;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background: var(--bg-panel-alt);
+  color: var(--text-muted);
+  font-size: 11px;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+.status-btn.on {
+  background: rgba(56, 189, 248, 0.18);
+  color: #7dd3fc;
+  border-color: #0284c7;
+  font-weight: 600;
+}
+
+/* 右側導引面板 */
+.guide-panel {
+  width: 370px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-panel);
+  border-left: 1px solid var(--border);
+}
+
+.guide-header {
+  padding: 12px 14px 10px;
+  border-bottom: 1px solid var(--border);
+}
+
+.step-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.step-badge {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.lesson-tag {
+  font-size: 11px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--bg-panel-alt);
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
+.progress-track {
+  height: 6px;
+  background: var(--bg-dark);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #38bdf8, #22c55e);
+  transition: width 0.25s ease;
+}
+
+.guide-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.guide-body h2 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+.step-goal {
+  margin: 0;
+  font-size: 13px;
+  color: #cbd5e1;
+  line-height: 1.55;
+}
+
+.card {
+  background: var(--bg-panel-alt);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 12px;
+}
+
+.card-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+
+.step-actions {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #e2e8f0;
+}
+
+.step-actions code {
+  background: #0f172a;
+  color: #7dd3fc;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+}
+
+.card-tip {
+  background: rgba(56, 189, 248, 0.08);
+  border-color: rgba(56, 189, 248, 0.3);
+}
+
+.card-tip p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #e0f2fe;
+}
+
+.card-rubric {
+  background: rgba(245, 158, 11, 0.08);
+  border-color: rgba(245, 158, 11, 0.3);
+}
+
+.card-rubric .card-title { color: #fbbf24; }
+
+.card-rubric ul {
+  margin: 0;
+  padding-left: 16px;
+  font-size: 12px;
+  line-height: 1.55;
+  color: #fef3c7;
+}
+
+.feedback-box {
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 12.5px;
+  line-height: 1.5;
+}
+
+.feedback-box.ok {
+  background: rgba(34, 197, 94, 0.14);
+  border: 1px solid #22c55e;
+  color: #dcfce7;
+}
+
+.feedback-box.warn {
+  background: rgba(245, 158, 11, 0.14);
+  border: 1px solid #f59e0b;
+  color: #fef3c7;
+}
+
+.feedback-title {
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.feedback-box p { margin: 0; }
+
+.guide-footer {
+  display: flex;
+  gap: 8px;
+  padding: 12px 14px;
+  border-top: 1px solid var(--border);
+  background: #161b22;
+}
+
+.guide-footer button {
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+.btn-primary {
+  flex: 1;
+  background: var(--accent-strong);
+  color: #fff;
+  border: 1px solid var(--accent);
+}
+
+.btn-primary:disabled {
+  background: #263140;
+  color: #64748b;
+  border-color: #334155;
+  cursor: not-allowed;
+}
+
+.btn-primary:not(:disabled):hover {
+  background: #0369a1;
+}
+
+.btn-secondary {
+  background: #232f3e;
+  color: #7dd3fc;
+  border: 1px solid #334e68;
+}
+
+.btn-secondary:hover { background: #2c3e52; }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
+.btn-ghost:hover { color: var(--text-main); border-color: #64748b; }
+
+/* 虛擬老師大字幕解說條與示範後選擇列 */
+.demo-subtitle-bar {
+  position: absolute;
+  left: 50%;
+  bottom: 16px;
+  transform: translateX(-50%);
+  width: min(92%, 720px);
+  background: rgba(15, 23, 42, 0.94);
+  border: 1.5px solid #facc15;
+  border-radius: 12px;
+  padding: 10px 14px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55);
+  z-index: 20;
+}
+
+.demo-sub-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.demo-speaker {
+  flex-shrink: 0;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: rgba(250, 204, 21, 0.18);
+  color: #fde047;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.demo-sub-text {
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #f8fafc;
+  font-weight: 500;
+}
+
+.btn-stop-demo {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid #ef4444;
+  background: rgba(239, 68, 68, 0.18);
+  color: #fecaca;
+  font-size: 12px;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+.btn-stop-demo:hover { background: #dc2626; color: #fff; }
+
+.demo-choice-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #334155;
+}
+
+.btn-practice {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 7px;
+  border: 1px solid #38bdf8;
+  background: #0284c7;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+.btn-practice:hover { background: #0369a1; }
+
+.btn-keep {
+  padding: 8px 12px;
+  border-radius: 7px;
+  border: 1px solid #22c55e;
+  background: rgba(34, 197, 94, 0.16);
+  color: #dcfce7;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+
+.btn-keep:hover { background: #16a34a; color: #fff; }
+
+/* 虛擬老師滑鼠游標與點擊水波紋 */
+.demo-cursor {
+  position: fixed;
+  z-index: 9999;
+  pointer-events: none;
+  transform: translate(-3px, -2px);
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.65));
+}
+
+.demo-cursor-tag {
+  margin-top: 16px;
+  padding: 2px 7px;
+  border-radius: 999px;
+  background: #facc15;
+  color: #0f172a;
+  font-size: 11px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.demo-ripple {
+  position: fixed;
+  z-index: 9998;
+  pointer-events: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 3px solid #facc15;
+  background: rgba(250, 204, 21, 0.25);
+  transform: translate(-50%, -50%) scale(0.5);
+}
+
+.demo-ripple.pop {
+  animation: demoRipplePop 0.38s ease-out forwards;
+}
+
+@keyframes demoRipplePop {
+  0% { transform: translate(-50%, -50%) scale(0.4); opacity: 1; }
+  100% { transform: translate(-50%, -50%) scale(3.2); opacity: 0; }
+}
+
+/* 右側面板快捷開啟對話框按鈕 */
+.step-quick-wrap {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px dashed #334155;
+}
+.btn-quick-dialog {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 7px;
+  border: 1px solid #38bdf8;
+  background: linear-gradient(135deg, rgba(2, 132, 199, 0.35), rgba(56, 189, 248, 0.18));
+  color: #e0f2fe;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+.btn-quick-dialog:hover {
+  background: #0284c7;
+  color: #fff;
+}
+
+/* 仿真 AutoCAD 繁中經典對話框層 */
+.acad-dialog-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 15;
+  background: rgba(15, 23, 42, 0.52);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px 18px 88px;
+}
+
+.acad-ctx-menu {
+  width: 240px;
+  background: #f8fafc;
+  color: #0f172a;
+  border: 1px solid #64748b;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+  border-radius: 4px;
+  padding: 4px 0;
+  font-size: 13px;
+}
+.acad-ctx-header {
+  padding: 4px 12px 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #475569;
+  border-bottom: 1px solid #cbd5e1;
+  margin-bottom: 3px;
+}
+.acad-ctx-item {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 6px 14px;
+  border: none;
+  background: transparent;
+  color: #0f172a;
+  font-size: 13px;
+  font-family: var(--font-sans);
+  cursor: pointer;
+}
+.acad-ctx-item:disabled {
+  color: #64748b;
+  cursor: default;
+}
+.acad-ctx-item:not(:disabled):hover,
+.acad-highlight-target {
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-weight: 700;
+}
+.acad-ctx-sep {
+  height: 1px;
+  background: #cbd5e1;
+  margin: 4px 6px;
+}
+
+.acad-win {
+  position: relative;
+  background: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #475569;
+  border-radius: 6px;
+  box-shadow: 0 18px 46px rgba(0, 0, 0, 0.65);
+  font-size: 12.5px;
+  max-width: 94%;
+  max-height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.acad-win-sm { width: 340px; }
+.acad-win-md { width: 460px; }
+.acad-win-lg { width: 580px; }
+.acad-win-xl { width: 650px; }
+
+/* 子視窗疊加置中 */
+#dlg-rc-subwin, #dlg-lt-loadwin, #dlg-st-newwin, #dlg-dim-newwin, #dlg-dim-editwin {
+  position: absolute;
+  z-index: 18;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.78);
+  border: 2px solid #0284c7;
+}
+
+.acad-titlebar {
+  background: linear-gradient(90deg, #1e3a8a, #2563eb);
+  color: #fff;
+  padding: 7px 10px;
+  font-weight: 700;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.acad-x {
+  border: none;
+  background: rgba(255, 255, 255, 0.16);
+  color: #fff;
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 700;
+}
+.acad-x:hover { background: #dc2626; }
+
+.acad-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px;
+  padding: 6px 10px 0;
+  background: #e2e8f0;
+  border-bottom: 1px solid #94a3b8;
+}
+.acad-tab {
+  padding: 5px 10px;
+  border: 1px solid #94a3b8;
+  border-bottom: none;
+  border-radius: 5px 5px 0 0;
+  background: #cbd5e1;
+  color: #1e293b;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+.acad-tab.active {
+  background: #f1f5f9;
+  color: #1d4ed8;
+  font-weight: 700;
+  position: relative;
+  top: 1px;
+}
+
+.acad-body {
+  padding: 12px 14px;
+  overflow-y: auto;
+}
+.acad-footer {
+  padding: 8px 14px;
+  background: #e2e8f0;
+  border-top: 1px solid #cbd5e1;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.acad-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.acad-group {
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  padding: 8px 10px;
+  margin: 0;
+  background: #fff;
+}
+.acad-group legend {
+  font-size: 12px;
+  font-weight: 700;
+  color: #1e3a8a;
+  padding: 0 5px;
+}
+.acad-field {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 6px;
+  font-size: 12.5px;
+}
+.acad-field:last-child { margin-bottom: 0; }
+.acad-field input, .acad-field select {
+  padding: 3px 6px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  background: #fff;
+  color: #0f172a;
+  font-size: 12.5px;
+  font-family: var(--font-sans);
+}
+.acad-check {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 4px;
+  cursor: pointer;
+}
+.acad-check-bold { font-weight: 700; color: #1e3a8a; }
+.acad-subdesc {
+  margin-left: 22px;
+  font-size: 11.5px;
+  color: #475569;
+  line-height: 1.45;
+}
+.acad-muted-note {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: #475569;
+}
+.acad-muted-inline {
+  font-size: 12px;
+  color: #475569;
+  font-weight: 600;
+}
+.acad-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.acad-inline-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 7px 8px;
+  background: #e2e8f0;
+  border-radius: 5px;
+}
+.acad-inline-form input, .acad-inline-form select {
+  padding: 4px 6px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  background: #fff;
+  color: #0f172a;
+  font-size: 12px;
+}
+
+.acad-btn {
+  padding: 5px 12px;
+  border: 1px solid #94a3b8;
+  border-radius: 4px;
+  background: #fff;
+  color: #0f172a;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: var(--font-sans);
+}
+.acad-btn:hover:not(:disabled) { background: #e0f2fe; border-color: #0284c7; }
+.acad-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.acad-btn-primary {
+  background: #0284c7;
+  color: #fff;
+  border-color: #0369a1;
+}
+.acad-btn-primary:hover:not(:disabled) { background: #0369a1; }
+.acad-btn-active {
+  background: #dbeafe;
+  border-color: #2563eb;
+  color: #1d4ed8;
+}
+.acad-btn-wide { width: 100%; }
+.acad-btn-sm { padding: 3px 8px; font-size: 11.5px; }
+
+.acad-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  font-size: 12px;
+}
+.acad-table th, .acad-table td {
+  border: 1px solid #cbd5e1;
+  padding: 4px 7px;
+  text-align: left;
+}
+.acad-table th { background: #e2e8f0; color: #1e293b; }
+.acad-table code {
+  background: #f1f5f9;
+  color: #0369a1;
+  padding: 1px 4px;
+  border-radius: 3px;
+  font-family: var(--font-mono);
+}
+.acad-row-ok td { background: #dcfce7; }
+.acad-swatch {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  border: 1px solid #475569;
+  margin-right: 5px;
+  vertical-align: middle;
+}
+
+.acad-listbox {
+  border: 1px solid #94a3b8;
+  background: #fff;
+  border-radius: 4px;
+  overflow-y: auto;
+  min-height: 75px;
+}
+.acad-list-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 8px;
+  cursor: pointer;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 12.5px;
+}
+.acad-list-item:hover:not(.disabled) { background: #eff6ff; }
+.acad-list-item.selected { background: #2563eb; color: #fff; }
+.acad-list-item.disabled { color: #64748b; cursor: default; }
+
+.acad-st-preview {
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f172a;
+  color: #facc15;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  transform-origin: center;
+  transition: transform 0.2s ease;
+}
+
+.acad-status-pill {
+  margin-top: 8px;
+  padding: 5px 8px;
+  border-radius: 4px;
+  background: #fef3c7;
+  border: 1px solid #f59e0b;
+  color: #92400e;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+.acad-status-pill.ok {
+  background: #dcfce7;
+  border-color: #22c55e;
+  color: #166534;
+}
+
+.acad-err {
+  margin-top: 8px;
+  padding: 6px 10px;
+  border-radius: 5px;
+  background: #fee2e2;
+  border: 1px solid #ef4444;
+  color: #b91c1c;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+/* 虛擬老師正在操作某個對話框控制項時的金色外框聚焦提示 */
+.demo-dom-focus {
+  outline: 3px solid #facc15 !important;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px rgba(250, 204, 21, 0.35) !important;
+}
+
+/* 確保老師字幕條浮在仿真視窗之上 */
+.demo-subtitle-bar {
+  z-index: 25;
+}

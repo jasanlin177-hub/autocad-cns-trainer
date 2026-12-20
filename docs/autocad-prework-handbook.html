@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>電腦輔助機械設計製圖前置作業 — 數位圖文教學手冊（作者：陳添財 老師）</title>
+  <style>
+    :root {
+      --bg: #0f172a; --card: #1e293b; --border: #334155;
+      --text: #f1f5f9; --muted: #94a3b8; --accent: #38bdf8; --gold: #facc15; --ok: #4ade80;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; padding: 28px 18px 72px; background: var(--bg); color: var(--text);
+      font-family: "Microsoft JhengHei", "Segoe UI", sans-serif; line-height: 1.65;
+    }
+    .container { max-width: 1080px; margin: 0 auto; }
+    header {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      border: 1px solid var(--border); border-left: 5px solid var(--accent);
+      border-radius: 12px; padding: 22px 26px; margin-bottom: 24px;
+    }
+    header h1 { margin: 0 0 8px; font-size: 24px; }
+    .meta { color: var(--muted); font-size: 13.5px; }
+    .meta strong { color: var(--gold); }
+    .nav-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .nav-pills a {
+      text-decoration: none; color: #e0f2fe; background: rgba(56,189,248,0.16);
+      border: 1px solid rgba(56,189,248,0.4); padding: 6px 13px; border-radius: 999px; font-size: 13px; font-weight: 600;
+    }
+    .nav-pills a:hover { background: rgba(56,189,248,0.3); }
+    .nav-pills a.back-sim { background: #0284c7; color: #fff; border-color: #38bdf8; }
+    .tip-banner {
+      background: rgba(56,189,248,0.12); border: 1px solid rgba(56,189,248,0.35);
+      border-radius: 10px; padding: 10px 16px; margin-bottom: 20px; font-size: 13.5px; color: #bae6fd;
+    }
+    section {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 22px 26px; margin-bottom: 24px;
+    }
+    h2 { margin: 0 0 14px; font-size: 20px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+    h3 { margin: 22px 0 10px; font-size: 16px; color: #fde047; }
+    table { width: 100%; border-collapse: collapse; margin: 10px 0 16px; font-size: 13.5px; }
+    th, td { border: 1px solid var(--border); padding: 7px 10px; text-align: left; }
+    th { background: #0f172a; color: #7dd3fc; }
+    tr:nth-child(even) td { background: rgba(15,23,42,0.35); }
+    code {
+      background: #0f172a; color: #7dd3fc; padding: 1px 6px; border-radius: 4px;
+      font-family: "Cascadia Code", Consolas, monospace; font-size: 12.5px;
+    }
+    .callout {
+      background: rgba(250,204,21,0.09); border: 1px solid rgba(250,204,21,0.35);
+      border-radius: 8px; padding: 12px 16px; margin: 14px 0; font-size: 13.5px; color: #fef3c7;
+    }
+
+    /* 高清自繪向量圖解卡片（全寬清晰呈現，點擊可全螢幕放大） */
+    figure.diagram-fig {
+      margin: 14px 0 20px;
+      background: #0f172a;
+      border: 1px solid #475569;
+      border-radius: 12px;
+      overflow: hidden;
+      cursor: zoom-in;
+      transition: border-color 0.16s ease, box-shadow 0.16s ease;
+    }
+    figure.diagram-fig:hover {
+      border-color: var(--accent);
+      box-shadow: 0 10px 28px rgba(2, 132, 199, 0.28);
+    }
+    figure.diagram-fig img {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #f8fafc;
+    }
+    figure.diagram-fig figcaption {
+      padding: 10px 14px;
+      font-size: 13px;
+      color: #cbd5e1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      border-top: 1px solid #334155;
+    }
+    .fig-tag {
+      flex-shrink: 0;
+      background: rgba(56,189,248,0.18);
+      color: #7dd3fc;
+      border: 1px solid rgba(56,189,248,0.4);
+      padding: 2px 10px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+
+    /* 全螢幕向量放大燈箱 (Lightbox) */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(2, 6, 23, 0.92);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .lightbox[hidden] { display: none !important; }
+    .lightbox-top {
+      width: min(1160px, 96vw);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 10px;
+      color: #f8fafc;
+      font-size: 14px;
+    }
+    .lightbox-controls { display: flex; gap: 8px; }
+    .lb-btn {
+      background: #1e293b; color: #f8fafc; border: 1px solid #475569;
+      border-radius: 6px; padding: 6px 12px; cursor: pointer; font-size: 13px; font-family: inherit;
+    }
+    .lb-btn:hover { background: #0284c7; border-color: #38bdf8; }
+    .lightbox-stage {
+      max-width: 96vw; max-height: 82vh; overflow: auto;
+      border-radius: 10px; border: 1px solid #475569; background: #f8fafc;
+    }
+    .lightbox-stage img { display: block; max-width: 94vw; max-height: 80vh; width: auto; height: auto; }
+    .lightbox-stage.zoomed img { max-width: none; max-height: none; width: 1400px; }
+
+    @media print {
+      body { background: #fff; color: #000; }
+      section, header { background: #fff; border-color: #999; }
+      th { background: #eee; color: #000; }
+      code { background: #f1f5f9; color: #000; }
+      .nav-pills, .tip-banner, .lightbox { display: none !important; }
+      figure.diagram-fig { break-inside: avoid; background: #fff; border-color: #94a3b8; }
+      figure.diagram-fig figcaption { color: #000; border-top-color: #cbd5e1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>電腦輔助機械設計製圖前置作業 — 數位圖文教學手冊</h1>
+      <div class="meta">
+        原著教材：臺北市立松山高級工農職業學校 機械科一年級《電腦輔助機械設計製圖前置作業（製圖與註解）》<br />
+        <strong>作者：陳添財 老師</strong>（授課教師：蘇瑜賢、蔡諭穎、陳添財） · 對應檢定：20800 電腦輔助機械設計製圖丙級 · 全套 12 張高清向量自繪圖解
+      </div>
+      <div class="nav-pills">
+        <a href="#u00">單元 0-0：常用功能與指令</a>
+        <a href="#u01">單元 0-1：CNS 環境設定</a>
+        <a href="#u02">單元 0-2：圖框與標題欄</a>
+        <a href="#u03">單元 0-3：基準圖稿與存檔</a>
+        <a href="../index.html" class="back-sim">← 回到 AutoCAD 互動模擬器</a>
+      </div>
+    </header>
+
+    <div class="tip-banner">
+      🎨 <strong>全向量高清重繪：</strong>本手冊所有操作視窗、步驟紅框標註與工程尺寸示意圖皆採 <strong>SVG 向量繪製</strong>，與模擬器介面 100% 對應且無限放大零鋸齒。<strong>點擊任意圖解即可全螢幕放大</strong>（支援鍵盤 <code>←</code> / <code>→</code> 切換與 <code>ESC</code> 關閉），亦支援直接 <code>Ctrl + P</code> 列印成教材講義。
+    </div>
+
+    <!-- ==================== 單元 0-0 ==================== -->
+    <section id="u00">
+      <h2>單元 0-0：AutoCAD 常用功能、指令、檔案介紹（作者：陳添財 老師）</h2>
+
+      <h3>一、常用鍵盤功能鍵</h3>
+      <table>
+        <thead><tr><th>按鍵</th><th>功能相同鍵</th><th>說明</th></tr></thead>
+        <tbody>
+          <tr><td><code>Esc</code></td><td>—</td><td>取消指令執行（Cancel）</td></tr>
+          <tr><td><code>Enter</code></td><td><code>Ctrl + M</code></td><td>執行或重複執行指令</td></tr>
+          <tr><td><code>↑</code></td><td>—</td><td>指令列退回前一指令</td></tr>
+          <tr><td><code>F1</code> / <code>F2</code></td><td>—</td><td>開啟輔助說明（Help）／ 圖形－文字畫面切換</td></tr>
+          <tr><td><code>F3</code> / <code>F4</code></td><td><code>Ctrl + F</code></td><td>物件鎖點開／關 ／ 3D 物件鎖點開／關</td></tr>
+          <tr><td><code>F5</code> / <code>F6</code></td><td><code>Ctrl + E</code> / <code>D</code></td><td>循環切換等角圖平面（上／右／左）／ 動態 UCS 開／關</td></tr>
+          <tr><td><code>F7</code> / <code>F8</code> / <code>F9</code></td><td><code>Ctrl + G / L / B</code></td><td>格點（線）顯示開／關 ／ 正交模式開／關 ／ 格點鎖點開／關</td></tr>
+          <tr><td><code>F10</code> / <code>F11</code> / <code>F12</code></td><td><code>Ctrl + U</code></td><td>極座標追蹤 ／ 物件鎖點追蹤 ／ 動態輸入開／關</td></tr>
+          <tr><td><code>Ctrl + A / X / C / V</code></td><td>—</td><td>全選 ／ 剪下 ／ 複製 ／ 貼上</td></tr>
+          <tr><td><code>Ctrl + O</code> / <code>Ctrl + S</code></td><td>—</td><td>開啟舊檔（Open）／ 快速圖檔儲存（Qsave）</td></tr>
+          <tr><td><code>Ctrl + 滑鼠右鍵</code></td><td>—</td><td>顯示物件鎖點功能表</td></tr>
+        </tbody>
+      </table>
+
+      <h3>二、滑鼠右鍵「Enter」設定（時間敏感 250ms）</h3>
+      <ol>
+        <li>繪圖區按滑鼠右鍵 → 點選 <code>選項(O)...</code> → 切至 <code>使用者偏好</code> 分頁 → 點選 <code>右鍵自訂(I)...</code>。</li>
+        <li>勾選 <strong>「打開對時間敏感的滑鼠右鍵功能(T)」</strong>（持續時間維持 <code>250</code> 毫秒）→ 點選 <code>套用並關閉</code> → <code>確定</code>。</li>
+        <li>效果：快按一下右鍵 = <code>Enter</code>（執行／重複指令）；按住不放（&gt;250ms）= 顯示快顯功能表。</li>
+      </ol>
+      <figure class="diagram-fig">
+        <img src="diagrams/fig-00-rightclick.svg" width="1000" height="398" alt="滑鼠右鍵 Enter 250ms 設定三步驟仿真視窗流程圖" />
+        <figcaption><span>圖 0-1：滑鼠右鍵「時間敏感 250ms」三步驟仿真視窗操作圖解</span><span class="fig-tag">向量圖解 1/12</span></figcaption>
+      </figure>
+
+      <h3>三、丙級檢定必背精簡指令與常用檔案類型</h3>
+      <figure class="diagram-fig">
+        <img src="diagrams/fig-00-commands.svg" width="1000" height="404" alt="AutoCAD 必背精簡指令速查圖" />
+        <figcaption><span>圖 0-2：AutoCAD 繪製／修改／註解管理必背精簡指令速查卡片</span><span class="fig-tag">向量圖解 2/12</span></figcaption>
+      </figure>
+
+      <table>
+        <thead><tr><th>副檔名</th><th>範例檔名</th><th>說明</th></tr></thead>
+        <tbody>
+          <tr><td><code>*.EXE</code></td><td><code>acad.exe</code></td><td>AutoCAD 系統應用程式</td></tr>
+          <tr><td><code>*.DWG</code></td><td><code>acad.dwg</code></td><td><strong>AutoCAD 圖形檔</strong>（正式圖面與基準圖稿 <code>cns.dwg</code>）</td></tr>
+          <tr><td><code>*.DWT</code></td><td><code>acad.dwt</code></td><td>AutoCAD 圖面樣版檔</td></tr>
+          <tr><td><code>*.DXF</code></td><td><code>acad.dxf</code></td><td>AutoCAD 圖形交換檔</td></tr>
+          <tr><td><code>*.DWF</code></td><td><code>acad.dwf</code></td><td>AutoCAD 網路圖形格式檔</td></tr>
+          <tr><td><code>*.MNU</code> / <code>*.MNS</code></td><td><code>acad.mnu</code> / <code>acad.mns</code></td><td>AutoCAD 功能表樣本檔／原始檔</td></tr>
+          <tr><td><code>*.PGP</code></td><td><code>acad.pgp</code></td><td>AutoCAD 程式參數檔（精簡指令縮寫定義）</td></tr>
+          <tr><td><code>*.LIN</code></td><td><code>acadiso.lin</code> / <code>cns.lin</code></td><td><strong>AutoCAD 線型定義檔</strong></td></tr>
+          <tr><td><code>*.MLN</code></td><td><code>acad.mln</code></td><td>AutoCAD 複線定義檔</td></tr>
+          <tr><td><code>*.PAT</code></td><td><code>acad.pat</code></td><td>AutoCAD 剖面線定義檔</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ==================== 單元 0-1 ==================== -->
+    <section id="u01">
+      <h2>單元 0-1：壹、CNS 繪圖環境設定（作者：陳添財 老師）</h2>
+
+      <h3>一、自訂線型檔 <code>cns.lin</code>（<code>-lt</code> → <code>C</code>）與載入線型（<code>lt</code>）</h3>
+      <figure class="diagram-fig">
+        <img src="diagrams/fig-01-linetypes.svg" width="1000" height="358" alt="cns.lin 5條標準線型比例與線型管理員載入圖解" />
+        <figcaption><span>圖 1-1：cns.lin 五條 CNS 標準線型視覺比例 ＆ 線型管理員 Shift 全選載入流程</span><span class="fig-tag">向量圖解 3/12</span></figcaption>
+      </figure>
+
+      <h3>二、圖層性質管理員（指令 <code>la</code>，共 9 大 CNS 標準圖層）</h3>
+      <figure class="diagram-fig">
+        <img src="diagrams/fig-01-layers.svg" width="1000" height="430" alt="圖層性質管理員 CNS 9 大標準圖層對照圖" />
+        <figcaption><span>圖 1-2：CNS 9 大標準圖層顏色、線型、筆寬與實際粗細視覺對照表</span><span class="fig-tag">向量圖解 4/12</span></figcaption>
+      </figure>
+
+      <h3>三、字型設定（指令 <code>st</code>）</h3>
+      <figure class="diagram-fig">
+        <img src="diagrams/fig-01-textstyle.svg" width="1000" height="404" alt="文字型式 ST 建立 cns 字型紅框標註圖" />
+        <figcaption><span>圖 1-3：文字型式（ST）新建 cns ＋ isocp3.shx ＋ chineset.shx ＋ 寬度係數 0.75 實視覺對比</span><span class="fig-tag">向量圖解 5/12</span></figcaption>
+      </figure>
+
+      <h3>四、標註型式設定（<code>dimstyle</code> 四大分頁 ＋ 直徑子型式 ＋ <code>dimfit = 2</code>）</h3>
+      <figure class="diagram-fig">
+        <img src="diagrams/fig-01-dimstyle-tabs.svg" width="1000" height="472" alt="標註型式 cns 四大分頁精確參數總圖" />
+        <figcaption><span>圖 1-4：標註型式 cns（起始於 ISO-25）【線】【符號與箭頭】【文字】【主要單位】完整參數圖解</span><span class="fig-tag">向量圖解 6/12</span></figcaption>
+      </figure>
+      <figure class="diagram-fig">
+        <img src="diagrams/fig-01-dimstyle-dia.svg" width="1000" height="306" alt="直徑標註子型式與 DIMFIT 2 流程圖" />
+        <figcaption><span>圖 1-5：新增「直徑標註」子型式【填入】、設 cns 為目前 ＆ 指令列 DIMFIT = 2</span><span class="fig-tag">向量圖解 7/12</span></figcaption>
+      </figure>
+
+      <h3>五、圖面單位（<code>units</code>）與系統選項（<code>options</code>）</h3>
+      <figure class="diagram-fig">
+        <img src="diagrams/fig-01-units-options.svg" width="1000" height="368" alt="圖面單位 UNITS 與選項 OPTIONS 三分頁設定圖解" />
+        <figcaption><span>圖 1-6：圖面單位（0.00 / 公釐）＆ 選項【檔案 D:\】【顯示 2000】【自動儲存 5 分鐘】</span><span class="fig-tag">向量圖解 8/12</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- ==================== 單元 0-2 ==================== -->
+    <section id="u02">
+      <h2>單元 0-2：貳、繪製圖框及標題欄（作者：陳添財 老師）</h2>
+
+      <h3>一、A3 圖紙範圍（<code>limits</code>）與 <code>bod</code> 裝訂邊圖框</h3>
+      <figure class="diagram-fig">
+        <img src="diagrams/fig-02-a3-frame.svg" width="1000" height="542" alt="A3 圖紙範圍 420x297 與 bod 裝訂邊圖框工程尺寸圖" />
+        <figcaption><span>圖 2-1：A3 圖面範圍（420×297）與 bod 藍色裝訂邊圖框（25,10 → 410,287）工程尺寸圖</span><span class="fig-tag">向量圖解 9/12</span></figcaption>
+      </figure>
+
+      <h3>二、右下角標題欄（<code>140 × 24</code>）分解、偏移、修剪與線粗分層</h3>
+      <figure class="diagram-fig">
+        <img src="diagrams/fig-02-titleblock-steps.svg" width="1000" height="514" alt="標題欄 140x24 四步驟幾何偏移與線粗分層工程圖解" />
+        <figcaption><span>圖 2-2：標題欄 4 步驟幾何偏移（P1~P4、Q1~Q4、45/15/20/20/40、T1 修剪合併與 0/dim 分層）</span><span class="fig-tag">向量圖解 10/12</span></figcaption>
+      </figure>
+
+      <h3>三、切至 <code>ch</code> 層填入多行文字（<code>t</code>）與標準標題欄完成圖</h3>
+      <figure class="diagram-fig">
+        <img src="diagrams/fig-02-mtext-finish.svg" width="1000" height="424" alt="多行文字編輯器設定與標準標題欄完成圖" />
+        <figcaption><span>圖 2-3：多行文字編輯器（cns / 字高 5 / 正中 MC / 置中對齊）＆ 標準 A3 標題欄完成對照圖</span><span class="fig-tag">向量圖解 11/12</span></figcaption>
+      </figure>
+    </section>
+
+    <!-- ==================== 單元 0-3 ==================== -->
+    <section id="u03">
+      <h2>單元 0-3：參、建立 CNS 基準圖稿檔 ＆ 肆、繪製試題解答（作者：陳添財 老師）</h2>
+      <ol>
+        <li><strong>建立母版 <code>cns.dwg</code></strong>：另存新檔 → 儲存位置選 <strong>D 槽准考證號碼資料夾</strong>（例：<code>D:\671738\</code>）→ 類型 <code>AutoCAD 20×× 圖面 (*.dwg)</code> → 檔名輸入 <code>cns</code> → 儲存。</li>
+        <li><strong>新建圖檔 1</strong>：確認開啟 <code>cns.dwg</code> → 另存為 <code>准考證號碼-1.dwg</code>（例 <code>671738-1</code>）→ 開始繪製第 1 張圖 → 完成記得按 <code>Ctrl + S</code> 儲存。</li>
+        <li><strong>新建圖檔 2</strong>：以「開啟舊檔 (<code>Ctrl + O</code>)」重新開啟乾淨的 <code>cns.dwg</code> → 另存為 <code>准考證號碼-2.dwg</code>（例 <code>671738-2</code>）→ 繪製第 2 張圖 → 完成記得按 <code>Ctrl + S</code> 儲存。</li>
+      </ol>
+
+      <figure class="diagram-fig">
+        <img src="diagrams/fig-03-saveas-flow.svg" width="1000" height="338" alt="圖面另存成視窗與基準圖稿 cns.dwg 流轉流程圖" />
+        <figcaption><span>圖 3-1：「圖面另存成 (SAVEAS)」仿真視窗標註 ＆ 考場防呆存檔流程圖</span><span class="fig-tag">向量圖解 12/12</span></figcaption>
+      </figure>
+
+      <div class="callout">
+        <strong>考場黃金守則：</strong>永遠先從 <code>cns.dwg</code>「另存新檔」再開始畫，才不會把乾淨的母版圖稿畫髒！每完成一個視圖就按一次 <code>Ctrl + S</code>。
+      </div>
+    </section>
+  </div>
+
+  <!-- 全螢幕向量放大燈箱 -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="教學圖解檢視器">
+    <div class="lightbox-top">
+      <span id="lbCaption">教學圖解</span>
+      <div class="lightbox-controls">
+        <button type="button" class="lb-btn" id="lbPrev">← 上一張</button>
+        <button type="button" class="lb-btn" id="lbZoom">🔍 放大 140%</button>
+        <button type="button" class="lb-btn" id="lbNext">下一張 →</button>
+        <button type="button" class="lb-btn" id="lbClose">✕ 關閉 (ESC)</button>
+      </div>
+    </div>
+    <div class="lightbox-stage" id="lbStage">
+      <img id="lbImg" src="" alt="" />
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const figs = Array.from(document.querySelectorAll('figure.diagram-fig'));
+      const lb = document.getElementById('lightbox');
+      const lbImg = document.getElementById('lbImg');
+      const lbCaption = document.getElementById('lbCaption');
+      const lbStage = document.getElementById('lbStage');
+      let cur = 0;
+
+      function openAt(idx) {
+        cur = (idx + figs.length) % figs.length;
+        const fig = figs[cur];
+        const img = fig.querySelector('img');
+        const cap = fig.querySelector('figcaption span:first-child').textContent;
+        lbImg.src = img.getAttribute('src');
+        lbImg.alt = img.alt;
+        lbCaption.textContent = `[${cur + 1}/${figs.length}] ${cap}`;
+        lbStage.classList.remove('zoomed');
+        lb.hidden = false;
+      }
+
+      figs.forEach((f, i) => f.addEventListener('click', () => openAt(i)));
+      document.getElementById('lbClose').addEventListener('click', () => { lb.hidden = true; });
+      document.getElementById('lbPrev').addEventListener('click', () => openAt(cur - 1));
+      document.getElementById('lbNext').addEventListener('click', () => openAt(cur + 1));
+      document.getElementById('lbZoom').addEventListener('click', () => lbStage.classList.toggle('zoomed'));
+      lb.addEventListener('click', (e) => { if (e.target === lb) lb.hidden = true; });
+      window.addEventListener('keydown', (e) => {
+        if (lb.hidden) return;
+        if (e.key === 'Escape') lb.hidden = true;
+        else if (e.key === 'ArrowLeft') openAt(cur - 1);
+        else if (e.key === 'ArrowRight') openAt(cur + 1);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 358" width="1000" height="358" font-family='"Microsoft JhengHei", "Noto Sans TC", "Segoe UI", sans-serif'>
+  <defs>
+    <filter id="shadow" x="-6%" y="-6%" width="115%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 2 L 10 5 L 0 8 z" fill="#16a34a"/>
+    </marker>
+    <linearGradient id="winTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="358" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  
+    <text x="24" y="34" fill="#0f172a" font-size="17" font-weight="800">單元 0-1｜建立自訂 CNS 線型檔 cns.lin（-lt）與載入線型（lt）圖解</text>
+    <text x="24" y="54" fill="#475569" font-size="12.5">定義規則：正數＝實線長度、負數＝空白間距、0.5＝短點（例：A,8,-1,0.5,-1,12）</text>
+
+    <!-- 左側：5 條線型視覺比例 -->
+    <rect x="24" y="70" width="494" height="266" rx="8" fill="#ffffff" stroke="#94a3b8" filter="url(#shadow)"/>
+    <text x="36" y="88" fill="#1e3a8a" font-size="13" font-weight="800">步驟 1：指令 -lt → C → 存檔 Support\cns.lin（5 條標準線型）</text>
+    
+      <rect x="34" y="90" width="474" height="38" rx="5" fill="#0f172a"/>
+      <text x="46" y="113" fill="#fde047" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>cen20</text>
+      <text x="106" y="113" fill="#cbd5e1" font-size="11.5">中心線（大）</text>
+      <line x1="196" y1="109" x2="322" y2="109" stroke="#ca8a04" stroke-width="2.4" stroke-dasharray="32,5,3,5,48,5"/>
+      <text x="332" y="113" fill="#7dd3fc" font-size="11" font-family='"Cascadia Code", Consolas, monospace'>A,8,-1,0.5,-1,12</text>
+    
+      <rect x="34" y="134" width="474" height="38" rx="5" fill="#1e293b"/>
+      <text x="46" y="157" fill="#fde047" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>cen10</text>
+      <text x="106" y="157" fill="#cbd5e1" font-size="11.5">中心線（中）</text>
+      <line x1="196" y1="153" x2="322" y2="153" stroke="#ca8a04" stroke-width="2.4" stroke-dasharray="14,5,3,5,30,5"/>
+      <text x="332" y="157" fill="#7dd3fc" font-size="11" font-family='"Cascadia Code", Consolas, monospace'>A,3,-1,0.5,-1,7</text>
+    
+      <rect x="34" y="178" width="474" height="38" rx="5" fill="#0f172a"/>
+      <text x="46" y="201" fill="#fde047" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>cen4</text>
+      <text x="106" y="201" fill="#cbd5e1" font-size="11.5">中心線（小）</text>
+      <line x1="196" y1="197" x2="322" y2="197" stroke="#ca8a04" stroke-width="2.4" stroke-dasharray="10,5,3,5,10,5"/>
+      <text x="332" y="201" fill="#7dd3fc" font-size="11" font-family='"Cascadia Code", Consolas, monospace'>A,2,-1,0.5,-1,2</text>
+    
+      <rect x="34" y="222" width="474" height="38" rx="5" fill="#1e293b"/>
+      <text x="46" y="245" fill="#fde047" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>chain</text>
+      <text x="106" y="245" fill="#cbd5e1" font-size="11.5">假想線（雙點）</text>
+      <line x1="196" y1="241" x2="322" y2="241" stroke="#d97706" stroke-width="2.4" stroke-dasharray="12,4,3,4,3,4,12,4"/>
+      <text x="332" y="245" fill="#7dd3fc" font-size="11" font-family='"Cascadia Code", Consolas, monospace'>A,2,-1,0.5,-1,0.5,-1,2</text>
+    
+      <rect x="34" y="266" width="474" height="38" rx="5" fill="#0f172a"/>
+      <text x="46" y="289" fill="#fde047" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>hid</text>
+      <text x="106" y="289" fill="#cbd5e1" font-size="11.5">隱藏虛線</text>
+      <line x1="196" y1="285" x2="322" y2="285" stroke="#c026d3" stroke-width="2.4" stroke-dasharray="14,5"/>
+      <text x="332" y="289" fill="#7dd3fc" font-size="11" font-family='"Cascadia Code", Consolas, monospace'>A,3,-1</text>
+    
+    <text x="36" y="328" fill="#475569" font-size="11.5">※ 全部 5 條定義完畢後，直接按 Enter 結束 -lt 指令。</text>
+
+    <!-- 箭頭 -->
+    <path d="M 526 205 L 556 205" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrRed)"/>
+
+    <!-- 右側：線型管理員載入流程 -->
+    
+  <g filter="url(#shadow)">
+    <rect x="566" y="70" width="410" height="266" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+    <path d="M 566 76 Q 566 70 572 70 L 970 70 Q 976 70 976 76 L 976 98 L 566 98 Z" fill="url(#winTitle)"/>
+    <text x="577" y="89" fill="#ffffff" font-size="13" font-weight="700">線型管理員 (lt) → 載入或重新載入線型</text>
+    <rect x="952" y="76" width="16" height="16" rx="3" fill="rgba(255,255,255,0.22)"/>
+    <text x="960" y="88" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">✕</text>
+    
+      <text x="580" y="116" fill="#0f172a" font-size="12" font-weight="700">① 點「載入(L)...」→ ② 點「檔案(F)...」選 cns.lin：</text>
+      
+  <rect x="580" y="126" width="86" height="26" rx="4" fill="#0284c7" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="623" y="143.5" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">檔案(F)...</text>
+      
+  <rect x="674" y="126" width="286" height="26" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="681" y="143.5" fill="#0f172a" font-size="12" font-weight="700">C:\...\Support\cns.lin</text>
+      
+  <rect x="578" y="124" width="384" height="30" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="962" cy="124" r="11" fill="#dc2626"/>
+  <text x="962" y="128" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">2</text>
+
+      <text x="580" y="176" fill="#0f172a" font-size="12" font-weight="700">③ 點 cen10 → 按住 Shift 點 hid（全選 5 條線型）：</text>
+      <rect x="580" y="186" width="380" height="98" rx="4" fill="#ffffff" stroke="#94a3b8"/>
+      
+        <rect x="582" y="188" width="376" height="18" fill="#2563eb"/>
+        <text x="590" y="201" fill="#ffffff" font-size="11.5" font-family='"Cascadia Code", Consolas, monospace'>cen10   ── · ──── · ──    中心線</text>
+      
+        <rect x="582" y="207" width="376" height="18" fill="#2563eb"/>
+        <text x="590" y="220" fill="#ffffff" font-size="11.5" font-family='"Cascadia Code", Consolas, monospace'>cen20   ──── · ────── ·   中心線</text>
+      
+        <rect x="582" y="226" width="376" height="18" fill="#2563eb"/>
+        <text x="590" y="239" fill="#ffffff" font-size="11.5" font-family='"Cascadia Code", Consolas, monospace'>cen4    ─ · ─ · ─ · ─     中心線</text>
+      
+        <rect x="582" y="245" width="376" height="18" fill="#2563eb"/>
+        <text x="590" y="258" fill="#ffffff" font-size="11.5" font-family='"Cascadia Code", Consolas, monospace'>chain   ─ · · ─ · · ─     假想線</text>
+      
+        <rect x="582" y="264" width="376" height="18" fill="#2563eb"/>
+        <text x="590" y="277" fill="#ffffff" font-size="11.5" font-family='"Cascadia Code", Consolas, monospace'>hid     ── ── ── ── ──    虛線</text>
+      
+      
+  <rect x="579" y="185" width="382" height="100" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="961" cy="185" r="11" fill="#dc2626"/>
+  <text x="961" y="189" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">3</text>
+
+      
+  <rect x="812" y="298" width="70" height="26" rx="4" fill="#0284c7" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="847" y="315.5" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">確定</text>
+      
+  <rect x="890" y="298" width="70" height="26" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="925" y="315.5" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">取消</text>
+      
+  <rect x="810" y="296" width="74" height="30" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="810" cy="296" r="11" fill="#dc2626"/>
+  <text x="810" y="300" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">4</text>
+    
+  </g>
+  
+</svg>

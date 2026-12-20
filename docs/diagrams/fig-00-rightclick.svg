@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 398" width="1000" height="398" font-family='"Microsoft JhengHei", "Noto Sans TC", "Segoe UI", sans-serif'>
+  <defs>
+    <filter id="shadow" x="-6%" y="-6%" width="115%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 2 L 10 5 L 0 8 z" fill="#16a34a"/>
+    </marker>
+    <linearGradient id="winTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="398" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  
+    <text x="24" y="34" fill="#0f172a" font-size="17" font-weight="800">單元 0-0｜滑鼠右鍵「Enter」功能設定（時間敏感 250ms）操作流程圖</text>
+    <text x="24" y="54" fill="#475569" font-size="12.5">原著教材：陳添財 老師（效果：快按右鍵＝Enter 重複指令；按住不放 &gt;250ms＝顯示快顯功能表）</text>
+
+    <!-- Step 1：右鍵快顯選單 -->
+    <g filter="url(#shadow)">
+      <rect x="24" y="76" width="186" height="255" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.3"/>
+      <rect x="24" y="76" width="186" height="26" rx="6" fill="#e2e8f0"/>
+      <text x="36" y="94" fill="#334155" font-size="12" font-weight="700">繪圖區按滑鼠右鍵</text>
+      <text x="38" y="124" fill="#64748b" font-size="12">重複 ERASE (R)</text><text x="38" y="145" fill="#64748b" font-size="12">最近的輸入 ▸</text><text x="38" y="166" fill="#64748b" font-size="12">剪貼簿 ▸</text><text x="38" y="187" fill="#64748b" font-size="12">平移 (P)</text><text x="38" y="208" fill="#64748b" font-size="12">縮放 (Z)</text><text x="38" y="229" fill="#64748b" font-size="12">快速選取(Q)...</text><text x="38" y="250" fill="#64748b" font-size="12">快速計算器</text><text x="38" y="271" fill="#64748b" font-size="12">性質(P)...</text>
+      <line x1="34" y1="286" x2="200" y2="286" stroke="#cbd5e1"/>
+      <rect x="30" y="293" width="174" height="28" rx="4" fill="#dbeafe"/>
+      <text x="42" y="312" fill="#1d4ed8" font-size="13" font-weight="800">☑ 選項(O)...</text>
+    </g>
+    
+  <rect x="30" y="293" width="174" height="28" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="30" cy="293" r="11" fill="#dc2626"/>
+  <text x="30" y="297" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">1</text>
+
+    <!-- 箭頭 1 → 2 -->
+    <path d="M 218 205 L 252 205" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrRed)"/>
+
+    <!-- Step 2：選項視窗 -->
+    
+  <g filter="url(#shadow)">
+    <rect x="262" y="76" width="338" height="255" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+    <path d="M 262 82 Q 262 76 268 76 L 594 76 Q 600 76 600 82 L 600 104 L 262 104 Z" fill="url(#winTitle)"/>
+    <text x="273" y="95" fill="#ffffff" font-size="13" font-weight="700">選項 — Drawing1.dwg</text>
+    <rect x="576" y="82" width="16" height="16" rx="3" fill="rgba(255,255,255,0.22)"/>
+    <text x="584" y="94" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">✕</text>
+    
+      <rect x="272" y="135" width="318" height="150" rx="4" fill="#ffffff" stroke="#cbd5e1"/>
+      <line x1="272" y1="135" x2="590" y2="135" stroke="#94a3b8" stroke-width="1"/><rect x="272" y="113" width="46" height="22" rx="4" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/><text x="295" y="127" fill="#334155" font-size="11.5" font-weight="600" text-anchor="middle">檔案</text><rect x="321" y="113" width="46" height="22" rx="4" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/><text x="344" y="127" fill="#334155" font-size="11.5" font-weight="600" text-anchor="middle">顯示</text><rect x="370" y="113" width="68" height="22" rx="4" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/><text x="404" y="127" fill="#334155" font-size="11.5" font-weight="600" text-anchor="middle">開啟儲存</text><rect x="441" y="113" width="46" height="22" rx="4" fill="#cbd5e1" stroke="#94a3b8" stroke-width="1"/><text x="464" y="127" fill="#334155" font-size="11.5" font-weight="600" text-anchor="middle">系統</text><rect x="490" y="111" width="81" height="25" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1"/><line x1="491" y1="135" x2="570" y2="135" stroke="#ffffff" stroke-width="2"/><text x="530.5" y="127" fill="#1d4ed8" font-size="11.5" font-weight="700" text-anchor="middle">使用者偏好</text>
+      
+  <rect x="493" y="110" width="83" height="26" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="576" cy="110" r="11" fill="#dc2626"/>
+  <text x="576" y="114" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">2</text>
+
+      <rect x="284" y="148" width="186" height="124" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="294" y="164" fill="#1e3a8a" font-size="11.5" font-weight="700">Windows 標準行為</text>
+      
+  <rect x="294" y="174" width="14" height="14" rx="2.5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.3"/>
+  <path d="M 297 181.2 L 300 184.5 L 305.5 177.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="315" y="185.5" fill="#0f172a" font-size="12.5" font-weight="500">視窗快速鍵(W)</text>
+      
+  <rect x="294" y="196" width="14" height="14" rx="2.5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.3"/>
+  <path d="M 297 203.2 L 300 206.5 L 305.5 199.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="315" y="207.5" fill="#0f172a" font-size="12.5" font-weight="500">繪圖區中的快顯功能表(S)</text>
+      
+  <rect x="296" y="224" width="160" height="28" rx="4" fill="#0284c7" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="376" y="242.5" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">右鍵自訂(I)...</text>
+      
+  <rect x="294" y="222" width="164" height="32" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="294" cy="222" r="11" fill="#dc2626"/>
+  <text x="294" y="226" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">3</text>
+
+      <rect x="480" y="148" width="100" height="124" rx="4" fill="#f8fafc" stroke="#cbd5e1"/>
+      <text x="490" y="164" fill="#1e3a8a" font-size="11.5" font-weight="700">插入比例</text>
+      <text x="490" y="188" fill="#475569" font-size="11">來源：公釐</text>
+      <text x="490" y="210" fill="#475569" font-size="11">目標：公釐</text>
+
+      
+  <rect x="446" y="294" width="68" height="26" rx="4" fill="#0284c7" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="480" y="311.5" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">確定</text>
+      
+  <rect x="522" y="294" width="68" height="26" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="556" y="311.5" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">取消</text>
+    
+  </g>
+
+    <!-- 箭頭 2 → 3 -->
+    <path d="M 608 205 L 642 205" stroke="#dc2626" stroke-width="2.6" marker-end="url(#arrRed)"/>
+
+    <!-- Step 3：右鍵自訂視窗 -->
+    
+  <g filter="url(#shadow)">
+    <rect x="652" y="76" width="324" height="255" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+    <path d="M 652 82 Q 652 76 658 76 L 970 76 Q 976 76 976 82 L 976 104 L 652 104 Z" fill="url(#winTitle)"/>
+    <text x="663" y="95" fill="#ffffff" font-size="13" font-weight="700">右鍵自訂</text>
+    <rect x="952" y="82" width="16" height="16" rx="3" fill="rgba(255,255,255,0.22)"/>
+    <text x="960" y="94" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">✕</text>
+    
+      <rect x="664" y="114" width="300" height="114" rx="5" fill="#ffffff" stroke="#94a3b8"/>
+      
+  <rect x="676" y="126" width="14" height="14" rx="2.5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.3"/>
+  <path d="M 679 133.2 L 682 136.5 L 687.5 129.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="697" y="137.5" fill="#1e3a8a" font-size="12.5" font-weight="700">打開對時間敏感的滑鼠右鍵功能(T)</text>
+      <text x="698" y="158" fill="#475569" font-size="11.5">快速按一下表示按下 Enter</text>
+      <text x="698" y="174" fill="#475569" font-size="11.5">按住滑鼠不放顯示快顯功能表</text>
+      <text x="676" y="206" fill="#0f172a" font-size="12" font-weight="600">按住滑鼠的持續時間(D)：</text>
+      
+  <rect x="828" y="189" width="64" height="24" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="835" y="205.5" fill="#0f172a" font-size="12" font-weight="700">250</text>
+      <text x="900" y="206" fill="#0f172a" font-size="12">毫秒</text>
+      
+  <rect x="670" y="120" width="288" height="99" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="670" cy="120" r="11" fill="#dc2626"/>
+  <text x="670" y="124" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">4</text>
+
+      <rect x="664" y="236" width="300" height="46" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="676" y="254" fill="#64748b" font-size="11.5">預設模式：○ 重複上個指令   ◉ 快顯功能表</text>
+      <text x="676" y="272" fill="#64748b" font-size="11.5">指令模式：◉ 快顯功能表：指令選項出現時啟用</text>
+
+      
+  <rect x="776" y="294" width="108" height="26" rx="4" fill="#0284c7" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="830" y="311.5" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">套用並關閉</text>
+      
+  <rect x="892" y="294" width="68" height="26" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="926" y="311.5" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">取消</text>
+      
+  <rect x="774" y="292" width="112" height="30" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="774" cy="292" r="11" fill="#dc2626"/>
+  <text x="774" y="296" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">5</text>
+    
+  </g>
+
+    <rect x="24" y="348" width="952" height="34" rx="7" fill="#fef3c7" stroke="#f59e0b"/>
+    <text x="40" y="370" fill="#92400e" font-size="12.5" font-weight="700">💡 實機口訣：① 繪圖區右鍵點選項 → ② 切「使用者偏好」→ ③ 點「右鍵自訂」→ ④ 勾時間敏感（250ms）→ ⑤ 套用並關閉 → 確定！</text>
+  
+</svg>

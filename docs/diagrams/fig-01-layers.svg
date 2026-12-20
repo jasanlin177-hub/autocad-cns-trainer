@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" font-family='"Microsoft JhengHei", "Noto Sans TC", "Segoe UI", sans-serif'>
+  <defs>
+    <filter id="shadow" x="-6%" y="-6%" width="115%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 2 L 10 5 L 0 8 z" fill="#16a34a"/>
+    </marker>
+    <linearGradient id="winTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="430" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  
+    <text x="24" y="34" fill="#0f172a" font-size="17" font-weight="800">單元 0-1｜圖層性質管理員（LA）— CNS 9 大標準圖層完整對照圖</text>
+    <text x="24" y="54" fill="#475569" font-size="12.5">原著標準：陳添財 老師（先改 0 層線粗 0.50mm，再依序新建其餘 8 層；右側深色區為實際線粗線型對比）</text>
+
+    
+  <g filter="url(#shadow)">
+    <rect x="24" y="70" width="952" height="342" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+    <path d="M 24 76 Q 24 70 30 70 L 970 70 Q 976 70 976 76 L 976 98 L 24 98 Z" fill="url(#winTitle)"/>
+    <text x="35" y="89" fill="#ffffff" font-size="13" font-weight="700">圖層性質管理員 — 目前共 9 個標準圖層</text>
+    <rect x="952" y="76" width="16" height="16" rx="3" fill="rgba(255,255,255,0.22)"/>
+    <text x="960" y="88" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">✕</text>
+    
+      <rect x="36" y="108" width="928" height="30" fill="#e2e8f0" stroke="#94a3b8"/>
+      <text x="50" y="128" fill="#1e293b" font-size="12.5" font-weight="800">名稱</text>
+      <text x="135" y="128" fill="#1e293b" font-size="12.5" font-weight="800">顏色（色號）</text>
+      <text x="260" y="128" fill="#1e293b" font-size="12.5" font-weight="800">線型</text>
+      <text x="385" y="128" fill="#1e293b" font-size="12.5" font-weight="800">筆寬 (線粗)</text>
+      <text x="470" y="128" fill="#1e293b" font-size="12.5" font-weight="800">實際線條粗細與線型視覺預覽</text>
+      <text x="700" y="128" fill="#1e293b" font-size="12.5" font-weight="800">主要繪圖用途</text>
+      
+      <rect x="36" y="140" width="928" height="27" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
+      <text x="50" y="158" fill="#0f172a" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>0</text>
+      <rect x="135" y="146" width="14" height="14" rx="2" fill="#f8fafc" stroke="#475569"/>
+      <text x="156" y="158" fill="#1e293b" font-size="12.5">7 (白)</text>
+      <text x="260" y="158" fill="#0369a1" font-size="12.5" font-family='"Cascadia Code", Consolas, monospace'>Continuous</text>
+      <text x="385" y="158" fill="#0f172a" font-size="12.5" font-weight="700">0.50 mm</text>
+      <rect x="470" y="143" width="215" height="21" rx="3" fill="#0f172a"/>
+      <line x1="484" y1="153.5" x2="670" y2="153.5" stroke="#f8fafc" stroke-width="3.6" />
+      <text x="700" y="158" fill="#334155" font-size="12">粗實線輪廓、標題欄外框線</text>
+    
+      <rect x="36" y="168" width="928" height="27" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.8"/>
+      <text x="50" y="186" fill="#0f172a" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>bod</text>
+      <rect x="135" y="174" width="14" height="14" rx="2" fill="#3b82f6" stroke="#475569"/>
+      <text x="156" y="186" fill="#1e293b" font-size="12.5">5 (藍)</text>
+      <text x="260" y="186" fill="#0369a1" font-size="12.5" font-family='"Cascadia Code", Consolas, monospace'>Continuous</text>
+      <text x="385" y="186" fill="#0f172a" font-size="12.5" font-weight="700">0.70 mm</text>
+      <rect x="470" y="171" width="215" height="21" rx="3" fill="#0f172a"/>
+      <line x1="484" y1="181.5" x2="670" y2="181.5" stroke="#3b82f6" stroke-width="5" />
+      <text x="700" y="186" fill="#334155" font-size="12">A3 圖框（最粗）</text>
+    
+      <rect x="36" y="196" width="928" height="27" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
+      <text x="50" y="214" fill="#0f172a" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>cen</text>
+      <rect x="135" y="202" width="14" height="14" rx="2" fill="#facc15" stroke="#475569"/>
+      <text x="156" y="214" fill="#1e293b" font-size="12.5">2 (黃)</text>
+      <text x="260" y="214" fill="#0369a1" font-size="12.5" font-family='"Cascadia Code", Consolas, monospace'>cen20</text>
+      <text x="385" y="214" fill="#0f172a" font-size="12.5" font-weight="700">0.18 mm</text>
+      <rect x="470" y="199" width="215" height="21" rx="3" fill="#0f172a"/>
+      <line x1="484" y1="209.5" x2="670" y2="209.5" stroke="#facc15" stroke-width="1.4" stroke-dasharray="22,4,3,4"/>
+      <text x="700" y="214" fill="#334155" font-size="12">中心線（一點鏈線）</text>
+    
+      <rect x="36" y="224" width="928" height="27" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.8"/>
+      <text x="50" y="242" fill="#0f172a" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>ch</text>
+      <rect x="135" y="230" width="14" height="14" rx="2" fill="#ef4444" stroke="#475569"/>
+      <text x="156" y="242" fill="#1e293b" font-size="12.5">1 (紅)</text>
+      <text x="260" y="242" fill="#0369a1" font-size="12.5" font-family='"Cascadia Code", Consolas, monospace'>Continuous</text>
+      <text x="385" y="242" fill="#0f172a" font-size="12.5" font-weight="700">0.25 mm</text>
+      <rect x="470" y="227" width="215" height="21" rx="3" fill="#0f172a"/>
+      <line x1="484" y1="237.5" x2="670" y2="237.5" stroke="#ef4444" stroke-width="2" />
+      <text x="700" y="242" fill="#334155" font-size="12">中文字（標題欄文字）</text>
+    
+      <rect x="36" y="252" width="928" height="27" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
+      <text x="50" y="270" fill="#0f172a" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>chain</text>
+      <rect x="135" y="258" width="14" height="14" rx="2" fill="#facc15" stroke="#475569"/>
+      <text x="156" y="270" fill="#1e293b" font-size="12.5">2 (黃)</text>
+      <text x="260" y="270" fill="#0369a1" font-size="12.5" font-family='"Cascadia Code", Consolas, monospace'>chain</text>
+      <text x="385" y="270" fill="#0f172a" font-size="12.5" font-weight="700">0.18 mm</text>
+      <rect x="470" y="255" width="215" height="21" rx="3" fill="#0f172a"/>
+      <line x1="484" y1="265.5" x2="670" y2="265.5" stroke="#facc15" stroke-width="1.4" stroke-dasharray="14,3,2,3,2,3"/>
+      <text x="700" y="270" fill="#334155" font-size="12">假想線（兩點鏈線）</text>
+    
+      <rect x="36" y="280" width="928" height="27" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.8"/>
+      <text x="50" y="298" fill="#0f172a" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>dim</text>
+      <rect x="135" y="286" width="14" height="14" rx="2" fill="#22c55e" stroke="#475569"/>
+      <text x="156" y="298" fill="#1e293b" font-size="12.5">3 (綠)</text>
+      <text x="260" y="298" fill="#0369a1" font-size="12.5" font-family='"Cascadia Code", Consolas, monospace'>Continuous</text>
+      <text x="385" y="298" fill="#0f172a" font-size="12.5" font-weight="700">0.18 mm</text>
+      <rect x="470" y="283" width="215" height="21" rx="3" fill="#0f172a"/>
+      <line x1="484" y1="293.5" x2="670" y2="293.5" stroke="#22c55e" stroke-width="1.4" />
+      <text x="700" y="298" fill="#334155" font-size="12">尺度標註、標題欄內部細線</text>
+    
+      <rect x="36" y="308" width="928" height="27" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
+      <text x="50" y="326" fill="#0f172a" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>hat</text>
+      <rect x="135" y="314" width="14" height="14" rx="2" fill="#22d3ee" stroke="#475569"/>
+      <text x="156" y="326" fill="#1e293b" font-size="12.5">4 (青)</text>
+      <text x="260" y="326" fill="#0369a1" font-size="12.5" font-family='"Cascadia Code", Consolas, monospace'>Continuous</text>
+      <text x="385" y="326" fill="#0f172a" font-size="12.5" font-weight="700">0.18 mm</text>
+      <rect x="470" y="311" width="215" height="21" rx="3" fill="#0f172a"/>
+      <line x1="484" y1="321.5" x2="670" y2="321.5" stroke="#22d3ee" stroke-width="1.4" />
+      <text x="700" y="326" fill="#334155" font-size="12">剖面線</text>
+    
+      <rect x="36" y="336" width="928" height="27" fill="#f8fafc" stroke="#e2e8f0" stroke-width="0.8"/>
+      <text x="50" y="354" fill="#0f172a" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>hid</text>
+      <rect x="135" y="342" width="14" height="14" rx="2" fill="#e879f9" stroke="#475569"/>
+      <text x="156" y="354" fill="#1e293b" font-size="12.5">6 (洋紅)</text>
+      <text x="260" y="354" fill="#0369a1" font-size="12.5" font-family='"Cascadia Code", Consolas, monospace'>hid</text>
+      <text x="385" y="354" fill="#0f172a" font-size="12.5" font-weight="700">0.35 mm</text>
+      <rect x="470" y="339" width="215" height="21" rx="3" fill="#0f172a"/>
+      <line x1="484" y1="349.5" x2="670" y2="349.5" stroke="#e879f9" stroke-width="2.7" stroke-dasharray="10,4"/>
+      <text x="700" y="354" fill="#334155" font-size="12">隱藏線（虛線）</text>
+    
+      <rect x="36" y="364" width="928" height="27" fill="#ffffff" stroke="#e2e8f0" stroke-width="0.8"/>
+      <text x="50" y="382" fill="#0f172a" font-size="13" font-weight="800" font-family='"Cascadia Code", Consolas, monospace'>txt</text>
+      <rect x="135" y="370" width="14" height="14" rx="2" fill="#e879f9" stroke="#475569"/>
+      <text x="156" y="382" fill="#1e293b" font-size="12.5">6 (洋紅)</text>
+      <text x="260" y="382" fill="#0369a1" font-size="12.5" font-family='"Cascadia Code", Consolas, monospace'>Continuous</text>
+      <text x="385" y="382" fill="#0f172a" font-size="12.5" font-weight="700">0.35 mm</text>
+      <rect x="470" y="367" width="215" height="21" rx="3" fill="#0f172a"/>
+      <line x1="484" y1="377.5" x2="670" y2="377.5" stroke="#e879f9" stroke-width="2.7" />
+      <text x="700" y="382" fill="#334155" font-size="12">英文／數字註解文字</text>
+    
+    
+  </g>
+  
+</svg>

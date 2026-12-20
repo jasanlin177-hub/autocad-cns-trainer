@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 404" width="1000" height="404" font-family='"Microsoft JhengHei", "Noto Sans TC", "Segoe UI", sans-serif'>
+  <defs>
+    <filter id="shadow" x="-6%" y="-6%" width="115%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 2 L 10 5 L 0 8 z" fill="#16a34a"/>
+    </marker>
+    <linearGradient id="winTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="404" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  
+    <text x="24" y="34" fill="#0f172a" font-size="17" font-weight="800">單元 0-1｜文字型式（ST）建立 cns 工程字型設定圖解</text>
+    <text x="24" y="54" fill="#475569" font-size="12.5">SHX 字體選 isocp3.shx ＋ 勾選大字體 chineset.shx（防中文變問號亂碼）＋ 寬度係數 0.75（標題欄修長整齊）</text>
+
+    
+  <g filter="url(#shadow)">
+    <rect x="24" y="70" width="620" height="312" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+    <path d="M 24 76 Q 24 70 30 70 L 638 70 Q 644 70 644 76 L 644 98 L 24 98 Z" fill="url(#winTitle)"/>
+    <text x="35" y="89" fill="#ffffff" font-size="13" font-weight="700">文字型式（指令 ST）</text>
+    <rect x="620" y="76" width="16" height="16" rx="3" fill="rgba(255,255,255,0.22)"/>
+    <text x="628" y="88" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">✕</text>
+    
+      <!-- 左：型式清單 -->
+      <rect x="40" y="114" width="180" height="142" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="50" y="132" fill="#1e3a8a" font-size="12" font-weight="700">型式(S)</text>
+      <rect x="50" y="140" width="160" height="72" rx="3" fill="#f8fafc" stroke="#94a3b8"/>
+      <text x="58" y="158" fill="#475569" font-size="12">Annotative</text>
+      <text x="58" y="178" fill="#475569" font-size="12">Standard</text>
+      <rect x="51" y="186" width="158" height="22" fill="#2563eb"/>
+      <text x="58" y="201" fill="#ffffff" font-size="12.5" font-weight="700">cns</text>
+      
+  <rect x="50" y="220" width="76" height="26" rx="4" fill="#0284c7" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="88" y="237.5" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">新建(N)...</text>
+      
+  <rect x="132" y="220" width="78" height="26" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="171" y="237.5" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">設為目前</text>
+      
+  <rect x="48" y="184" width="164" height="65" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="48" cy="184" r="11" fill="#dc2626"/>
+  <text x="48" y="188" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">1</text>
+
+      <!-- 右：字體設定 -->
+      <rect x="234" y="114" width="394" height="142" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="246" y="132" fill="#1e3a8a" font-size="12" font-weight="700">字體</text>
+      <text x="246" y="156" fill="#0f172a" font-size="12">SHX 字體(F)：</text>
+      
+  <rect x="340" y="140" width="272" height="24" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="347" y="156.5" fill="#0f172a" font-size="12" font-weight="700">isocp3.shx</text>
+  <path d="M 598 150 L 603 155 L 608 150" fill="none" stroke="#475569" stroke-width="1.5"/>
+      
+  <rect x="338" y="138" width="276" height="28" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="338" cy="138" r="11" fill="#dc2626"/>
+  <text x="338" y="142" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">2</text>
+
+      
+  <rect x="246" y="178" width="14" height="14" rx="2.5" fill="#2563eb" stroke="#1d4ed8" stroke-width="1.3"/>
+  <path d="M 249 185.2 L 252 188.5 L 257.5 181.5" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="267" y="189.5" fill="#1e3a8a" font-size="12.5" font-weight="700">使用大字體(U)</text>
+      
+  <rect x="242" y="174" width="140" height="24" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="242" cy="174" r="11" fill="#dc2626"/>
+  <text x="242" y="178" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">3</text>
+
+      <text x="246" y="224" fill="#0f172a" font-size="12">大字體(G)：</text>
+      
+  <rect x="340" y="208" width="272" height="24" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="347" y="224.5" fill="#0f172a" font-size="12" font-weight="700">chineset.shx</text>
+  <path d="M 598 218 L 603 223 L 608 218" fill="none" stroke="#475569" stroke-width="1.5"/>
+      
+  <rect x="338" y="206" width="276" height="28" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="338" cy="206" r="11" fill="#dc2626"/>
+  <text x="338" y="210" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">4</text>
+
+      <!-- 下左：效果 -->
+      <rect x="40" y="266" width="286" height="72" rx="5" fill="#ffffff" stroke="#cbd5e1"/>
+      <text x="50" y="284" fill="#1e3a8a" font-size="12" font-weight="700">效果</text>
+      <text x="50" y="310" fill="#0f172a" font-size="12">寬度係數(W)：</text>
+      
+  <rect x="140" y="294" width="78" height="24" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="147" y="310.5" fill="#0f172a" font-size="12" font-weight="700">0.75</text>
+      <text x="228" y="310" fill="#64748b" font-size="11.5">高度 0.0000</text>
+      
+  <rect x="138" y="292" width="82" height="28" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="138" cy="292" r="11" fill="#dc2626"/>
+  <text x="138" y="296" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">5</text>
+
+      <!-- 下右：按鈕 -->
+      
+  <rect x="450" y="344" width="82" height="28" rx="4" fill="#0284c7" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="491" y="362.5" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">套用(A)</text>
+      
+  <rect x="542" y="344" width="82" height="28" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="583" y="362.5" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">關閉(C)</text>
+      
+  <rect x="448" y="342" width="178" height="32" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="448" cy="342" r="11" fill="#dc2626"/>
+  <text x="448" y="346" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">6</text>
+    
+  </g>
+
+    <!-- 右側：寬度係數 1.0 vs 0.75 實視覺對比卡 -->
+    <rect x="664" y="70" width="312" height="312" rx="8" fill="#ffffff" stroke="#94a3b8" filter="url(#shadow)"/>
+    <text x="680" y="98" fill="#1e3a8a" font-size="14" font-weight="800">為什麼寬度係數要設 0.75？</text>
+    <text x="680" y="120" fill="#475569" font-size="12">標題欄第 1 欄只有 45mm 寬，</text>
+    <text x="680" y="138" fill="#475569" font-size="12">預設 1.0 字太胖會擠出框外！</text>
+
+    <rect x="680" y="156" width="280" height="78" rx="6" fill="#0f172a"/>
+    <text x="692" y="176" fill="#fca5a5" font-size="11.5" font-weight="700">✗ 寬度係數 1.0（太寬容易超框）</text>
+    <text x="820" y="214" fill="#f8fafc" font-size="16" font-weight="700" text-anchor="middle">電腦輔助機械設計製圖丙級</text>
+
+    <rect x="680" y="248" width="280" height="78" rx="6" fill="#0f172a" stroke="#22c55e" stroke-width="2"/>
+    <text x="692" y="268" fill="#86efac" font-size="11.5" font-weight="700">✓ 寬度係數 0.75（修長整齊剛剛好）</text>
+    <g transform="translate(820, 306) scale(0.75, 1)">
+      <text x="0" y="0" fill="#fde047" font-size="17" font-weight="700" text-anchor="middle">電腦輔助機械設計製圖丙級</text>
+    </g>
+
+    <text x="680" y="356" fill="#0f172a" font-size="12" font-weight="700">★ 最後一定要按「套用(A)」再「關閉(C)」！</text>
+  
+</svg>

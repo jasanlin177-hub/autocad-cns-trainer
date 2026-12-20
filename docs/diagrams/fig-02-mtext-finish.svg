@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 424" width="1000" height="424" font-family='"Microsoft JhengHei", "Noto Sans TC", "Segoe UI", sans-serif'>
+  <defs>
+    <filter id="shadow" x="-6%" y="-6%" width="115%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 2 L 10 5 L 0 8 z" fill="#16a34a"/>
+    </marker>
+    <linearGradient id="winTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="424" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  
+    <text x="24" y="34" fill="#0f172a" font-size="17" font-weight="800">單元 0-2｜切至 ch 層使用多行文字（T）與標準 A3 標題欄完成圖</text>
+    <text x="24" y="54" fill="#475569" font-size="12.5">原著標準：陳添財 老師（型式 cns、字高 5、對正 正中 MC ＋ 置中對齊；右側 3 格留空供填寫試題編號與簽名）</text>
+
+    <!-- 上方：仿真多行文字工具列 -->
+    
+  <g filter="url(#shadow)">
+    <rect x="80" y="72" width="840" height="114" rx="6" fill="#f1f5f9" stroke="#64748b" stroke-width="1.4"/>
+    <path d="M 80 78 Q 80 72 86 72 L 914 72 Q 920 72 920 78 L 920 100 L 80 100 Z" fill="url(#winTitle)"/>
+    <text x="91" y="91" fill="#ffffff" font-size="13" font-weight="700">多行文字編輯器（指令 T — 目前圖層：ch 紅 0.25mm）</text>
+    <rect x="896" y="78" width="16" height="16" rx="3" fill="rgba(255,255,255,0.22)"/>
+    <text x="904" y="90" fill="#ffffff" font-size="11" font-weight="700" text-anchor="middle">✕</text>
+    
+      <text x="100" y="134" fill="#0f172a" font-size="12.5" font-weight="700">型式：</text>
+      
+  <rect x="146" y="116" width="104" height="26" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="153" y="133.5" fill="#0f172a" font-size="12" font-weight="700">cns</text>
+  <path d="M 236 127 L 241 132 L 246 127" fill="none" stroke="#475569" stroke-width="1.5"/>
+      
+  <rect x="144" y="114" width="108" height="30" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="144" cy="114" r="11" fill="#dc2626"/>
+  <text x="144" y="118" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">1</text>
+
+      <text x="274" y="134" fill="#0f172a" font-size="12.5" font-weight="700">字高：</text>
+      
+  <rect x="320" y="116" width="70" height="26" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="327" y="133.5" fill="#0f172a" font-size="12" font-weight="700">5</text>
+      
+  <rect x="318" y="114" width="74" height="30" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="318" cy="114" r="11" fill="#dc2626"/>
+  <text x="318" y="118" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">2</text>
+
+      <text x="414" y="134" fill="#0f172a" font-size="12.5" font-weight="700">對正：</text>
+      
+  <rect x="460" y="116" width="128" height="26" rx="3" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6"/>
+  <text x="467" y="133.5" fill="#0f172a" font-size="12" font-weight="700">正中 (MC)</text>
+  <path d="M 574 127 L 579 132 L 584 127" fill="none" stroke="#475569" stroke-width="1.5"/>
+      
+  <rect x="458" y="114" width="132" height="30" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="458" cy="114" r="11" fill="#dc2626"/>
+  <text x="458" y="118" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">3</text>
+
+      
+  <rect x="612" y="116" width="110" height="26" rx="4" fill="#0284c7" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="667" y="133.5" fill="#ffffff" font-size="12" font-weight="700" text-anchor="middle">☰ 置中對齊</text>
+      
+  <rect x="610" y="114" width="114" height="30" rx="4" fill="rgba(220,38,38,0.06)" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="610" cy="114" r="11" fill="#dc2626"/>
+  <text x="610" y="118" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">4</text>
+
+      
+  <rect x="746" y="116" width="154" height="26" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="823" y="133.5" fill="#0f172a" font-size="12" font-weight="600" text-anchor="middle">✓ 關閉文字編輯器</text>
+      <text x="100" y="168" fill="#475569" font-size="12">提示：利用物件鎖點「對角拉出每一格的對角線框」，文字設「正中 (MC)」就會自動置中於每格正中央！</text>
+    
+  </g>
+
+    <!-- 下方：1:1 比例高解析標準標題欄完成圖 -->
+    <rect x="64" y="204" width="872" height="202" rx="10" fill="#0f172a" stroke="#334155" filter="url(#shadow)"/>
+    <!-- 寬度尺寸標記 -->
+    <text x="215" y="218" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">45 mm</text><text x="395" y="218" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">15 mm</text><text x="500" y="218" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">20 mm</text><text x="620" y="218" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">20 mm</text><text x="800" y="218" fill="#7dd3fc" font-size="12" font-weight="700" text-anchor="middle">40 mm</text>
+
+    <!-- 細線 (dim 綠) -->
+    <line x1="80" y1="272" x2="920" y2="272" stroke="#4ade80" stroke-width="1.5"/>
+    <line x1="350" y1="320" x2="920" y2="320" stroke="#4ade80" stroke-width="1.5"/>
+    <line x1="440" y1="224" x2="440" y2="368" stroke="#4ade80" stroke-width="1.5"/><line x1="560" y1="224" x2="560" y2="368" stroke="#4ade80" stroke-width="1.5"/><line x1="680" y1="224" x2="680" y2="368" stroke="#4ade80" stroke-width="1.5"/>
+
+    <!-- 粗線 (0 層白 0.50mm) -->
+    <line x1="80" y1="224" x2="920" y2="224" stroke="#ffffff" stroke-width="3.2"/>
+    <line x1="80" y1="224" x2="80" y2="368" stroke="#ffffff" stroke-width="3.2"/>
+    <line x1="350" y1="224" x2="350" y2="368" stroke="#ffffff" stroke-width="3.2"/>
+
+    <!-- 圖框線 (bod 藍 0.70mm) -->
+    <line x1="80" y1="368" x2="920" y2="368" stroke="#38bdf8" stroke-width="4.4"/>
+    <line x1="920" y1="224" x2="920" y2="368" stroke="#38bdf8" stroke-width="4.4"/>
+
+    <!-- ch 層中文字（紅） -->
+    <text x="215" y="254" fill="#f87171" font-size="18" font-weight="700" text-anchor="middle">B. 電腦畫</text>
+    <text x="215" y="308" fill="#f87171" font-size="17" font-weight="700" text-anchor="middle">技術士技能檢定</text>
+    <text x="215" y="339.2" fill="#f87171" font-size="16" font-weight="700" text-anchor="middle">電腦輔助機械設計製圖丙級</text>
+
+    <text x="395" y="254" fill="#f87171" font-size="16" font-weight="700" text-anchor="middle">投影</text>
+    <text x="395" y="302" fill="#f87171" font-size="16" font-weight="700" text-anchor="middle">比例</text>
+    <text x="395" y="350" fill="#f87171" font-size="16" font-weight="700" text-anchor="middle">單位</text>
+
+    <text x="500" y="254" fill="#f87171" font-size="16" font-weight="700" text-anchor="middle">第三角法</text>
+    <text x="500" y="302" fill="#f87171" font-size="16" font-weight="700" text-anchor="middle">1 : 1</text>
+    <text x="500" y="350" fill="#f87171" font-size="16" font-weight="700" text-anchor="middle">mm</text>
+
+    <text x="620" y="254" fill="#f87171" font-size="15.5" font-weight="700" text-anchor="middle">試題編號</text>
+    <text x="620" y="302" fill="#f87171" font-size="14" font-weight="700" text-anchor="middle">術科測試編號</text>
+    <text x="620" y="350" fill="#f87171" font-size="15.5" font-weight="700" text-anchor="middle">簽名確認</text>
+
+    <text x="800" y="253" fill="#64748b" font-size="12" text-anchor="middle">（畫試題時填 20800-113301）</text>
+    <text x="800" y="301" fill="#64748b" font-size="12" text-anchor="middle">（填准考證號碼）</text>
+    <text x="800" y="349" fill="#64748b" font-size="12" text-anchor="middle">（出圖後親筆簽名）</text>
+
+    <text x="500" y="392" fill="#cbd5e1" font-size="12" text-anchor="middle">總尺寸 140 × 24 mm（3 列各高 8 mm；第 1 欄左下兩列合併高 16 mm）</text>
+  
+</svg>

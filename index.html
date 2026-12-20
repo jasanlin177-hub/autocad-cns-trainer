@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AutoCAD Mechanical 2027 互動教學模擬器 — 20800-113301-1 三視圖</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 頂部應用標題與模式控制列 -->
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-badge">AM</span>
+      <div class="brand-text">
+        <strong>AutoCAD Mechanical 2027 教學模擬器</strong>
+        <span class="brand-sub">高職零基礎語音互動引導 · 丙級 20800-113301-1</span>
+      </div>
+    </div>
+
+    <div class="topbar-controls">
+      <div class="control-group">
+        <label for="lessonSelect">關卡單元</label>
+        <select id="lessonSelect">
+          <option value="lesson-0-0">單元 0-0：常用功能、指令、檔案介紹（陳添財 老師）</option>
+          <option value="lesson-0-1">單元 0-1：CNS 繪圖環境設定（陳添財 老師）</option>
+          <option value="lesson-0-2">單元 0-2：繪製圖框及標題欄（陳添財 老師）</option>
+          <option value="lesson-0-3">單元 0-3：建立 CNS 基準圖稿與試題解答（陳添財 老師）</option>
+          <option value="lesson-0">單元 0-4：高一零基礎繪圖熱身（線／圓／鎖點／圓角）</option>
+          <option value="lesson-113301-1">單元 1：20800-113301-1 零件 1 俯視圖</option>
+          <option value="lesson-113301-left">單元 2：20800-113301-1 零件 1 左側視圖（全剖）</option>
+          <option value="lesson-113301-front">單元 3：20800-113301-1 零件 1 前視圖</option>
+        </select>
+      </div>
+
+      <div class="control-group" id="variantGroup">
+        <label for="variantX">變更 X</label>
+        <select id="variantX">
+          <option value="12">X = 12 mm</option>
+          <option value="16">X = 16 mm</option>
+        </select>
+      </div>
+
+      <div class="control-group" id="variantYGroup">
+        <label for="variantY">變更 Y</label>
+        <select id="variantY">
+          <option value="3">Y = 3 個</option>
+          <option value="4">Y = 4 個</option>
+        </select>
+      </div>
+
+      <div class="control-group">
+        <label>引導</label>
+        <div class="segmented" id="modeToggle">
+          <button type="button" data-mode="guided" class="active" title="顯示虛線幽靈引導、按鈕高亮與目標圓點">Lv.1 手把手</button>
+          <button type="button" data-mode="hint" title="隱藏引導線，靠自己讀步驟完成">Lv.2 獨立練</button>
+        </div>
+      </div>
+
+      <div class="control-group">
+        <button type="button" id="btnVoiceToggle" class="voice-btn on" title="切換語音解說開關 (zh-TW)">🔊 語音開</button>
+        <select id="voiceSelect" aria-label="語音角色" title="選擇教學語音角色（切換時即時試聽）">
+          <option value="mp3:hsiaochen" selected>曉臻 (自然女聲)</option>
+        </select>
+        <select id="speechRate" aria-label="語音語速" title="調整示範語音速度">
+          <option value="0.85">慢速</option>
+          <option value="1.0" selected>標準</option>
+          <option value="1.2">稍快</option>
+        </select>
+        <a href="docs/autocad-prework-handbook.html" target="_blank" class="handbook-link" title="開啟陳添財老師《前置作業》完整數位手冊">📖 手冊</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mechanical Ribbon 風格指令工具列 -->
+  <nav class="ribbon" aria-label="AutoCAD Mechanical 指令列">
+    <div class="ribbon-group">
+      <div class="ribbon-buttons">
+        <button class="tool-btn" data-cmd="AMCENTLINE" title="Mechanical 中心線（自動套用 AM_7 紅色點劃線）">
+          <span class="tool-icon icon-cl">┼</span>
+          <span class="tool-label">中心線</span>
+          <span class="tool-key">AMCENTLINE</span>
+        </button>
+        <button class="tool-btn" data-cmd="LINE" title="繪製直線（快捷鍵 L）">
+          <span class="tool-icon">╱</span>
+          <span class="tool-label">直線</span>
+          <span class="tool-key">L</span>
+        </button>
+        <button class="tool-btn" data-cmd="AMHIDDEN" title="繪製隱藏線（自動套用 AM_3 青色虛線，快捷鍵 LH）">
+          <span class="tool-icon icon-hid">┄</span>
+          <span class="tool-label">隱藏線</span>
+          <span class="tool-key">AMHIDDEN</span>
+        </button>
+        <button class="tool-btn" data-cmd="RECTANG" title="繪製矩形（快捷鍵 REC）">
+          <span class="tool-icon">▭</span>
+          <span class="tool-label">矩形</span>
+          <span class="tool-key">REC</span>
+        </button>
+        <button class="tool-btn" data-cmd="CIRCLE" title="繪製圓（快捷鍵 C，先打 CL 可畫中心圓）">
+          <span class="tool-icon">◯</span>
+          <span class="tool-label">圓</span>
+          <span class="tool-key">C</span>
+        </button>
+      </div>
+      <div class="ribbon-title">繪製 (Draw)</div>
+    </div>
+
+    <div class="ribbon-group">
+      <div class="ribbon-buttons">
+        <button class="tool-btn" data-cmd="OFFSET" title="偏移複製平行線（快捷鍵 O）">
+          <span class="tool-icon">║</span>
+          <span class="tool-label">偏移</span>
+          <span class="tool-key">O</span>
+        </button>
+        <button class="tool-btn" data-cmd="FILLET" title="倒圓角（快捷鍵 F，打 R 設半徑）">
+          <span class="tool-icon">╭</span>
+          <span class="tool-label">圓角</span>
+          <span class="tool-key">F</span>
+        </button>
+        <button class="tool-btn" data-cmd="BHATCH" title="填充 45° 剖面線（自動套用 AM_8，快捷鍵 H）">
+          <span class="tool-icon icon-hatch">▨</span>
+          <span class="tool-label">剖面線</span>
+          <span class="tool-key">BHATCH</span>
+        </button>
+        <button class="tool-btn" data-cmd="AMHOLE" title="Mechanical 標準螺絲孔 M5（含 3/4 細實線與中心線）">
+          <span class="tool-icon icon-hole">◎</span>
+          <span class="tool-label">M5 螺孔</span>
+          <span class="tool-key">AMHOLE</span>
+        </button>
+      </div>
+      <div class="ribbon-title">修改／標準件 (Modify)</div>
+    </div>
+
+    <div class="ribbon-group">
+      <div class="ribbon-buttons">
+        <button class="tool-btn" data-cmd="AMPOWERDIM" title="Mechanical 增強型標註（快捷鍵 AMPOWERDIM）">
+          <span class="tool-icon icon-dim">↔</span>
+          <span class="tool-label">增強標註</span>
+          <span class="tool-key">AMPOWERDIM</span>
+        </button>
+        <button class="tool-btn" data-cmd="AMSURFSYM" title="CNS 表面織構符號 Ra 0.8 / 3.2 / 12.5（快捷鍵 SURF）">
+          <span class="tool-icon icon-surf">▽</span>
+          <span class="tool-label">表面織構</span>
+          <span class="tool-key">AMSURFSYM</span>
+        </button>
+      </div>
+      <div class="ribbon-title">註解 (Annotate)</div>
+    </div>
+
+    <div class="ribbon-group">
+      <div class="ribbon-buttons">
+        <button class="tool-btn" data-cmd="UNDO" title="復原上一步（快捷鍵 U）">
+          <span class="tool-icon">↶</span>
+          <span class="tool-label">復原</span>
+          <span class="tool-key">U</span>
+        </button>
+        <button class="tool-btn" data-cmd="ZOOM" title="縮放至最適合視角（快捷鍵 Z）">
+          <span class="tool-icon">⌖</span>
+          <span class="tool-label">置中縮放</span>
+          <span class="tool-key">Z</span>
+        </button>
+      </div>
+      <div class="ribbon-title">檢視／復原</div>
+    </div>
+
+    <div class="ribbon-right">
+      <div class="layer-pill" id="layerIndicator" title="AutoCAD Mechanical 依指令自動管理圖層">
+        <span class="layer-dot"></span>
+        <span>目前圖層：AM_0 粗實線</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 中央主工作區：左側 CAD 畫布 + 指令列 ｜ 右側高一導引面板 -->
+  <main class="workspace">
+    <section class="cad-area">
+      <div class="canvas-wrap">
+        <canvas id="cadCanvas"></canvas>
+        <!-- 仿真 AutoCAD 繁中對話框覆蓋層（單元 0-0 ~ 0-3 互動設定視窗） -->
+        <div class="acad-dialog-layer" id="acadDialogLayer" hidden></div>
+        <div class="canvas-toast" id="canvasToast" hidden></div>
+        <div class="viewport-tip">滾輪縮放 · 中鍵 / Alt+左鍵平移 · ESC 取消指令</div>
+
+        <!-- 虛擬老師語音大字幕解說條與示範後選擇列 -->
+        <div class="demo-subtitle-bar" id="demoSubtitle" hidden>
+          <div class="demo-sub-row">
+            <span class="demo-speaker">🎓 老師示範</span>
+            <span class="demo-sub-text" id="demoSubtitleText"></span>
+            <button type="button" id="btnStopDemo" class="btn-stop-demo">■ 停止</button>
+          </div>
+          <div class="demo-choice-row" id="demoChoiceBar" hidden>
+            <button type="button" id="btnPracticeMyself" class="btn-practice">↺ 清除示範，換我親手畫一次！</button>
+            <button type="button" id="btnKeepAndNext" class="btn-keep">✓ 保留成果，繼續下一步</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 下方標準 AutoCAD 指令列 -->
+      <div class="cmdline-panel">
+        <div class="cmdline-log" id="cmdLog" aria-live="polite"></div>
+        <form class="cmdline-input-row" id="cmdForm" autocomplete="off">
+          <span class="cmd-prompt" id="cmdPrompt">指令:</span>
+          <input
+            type="text"
+            id="cmdInput"
+            aria-label="AutoCAD 指令列輸入框"
+            placeholder="輸入指令（L、LH、C、REC、AMCENTLINE、O、F、H、SURF、AMHOLE）或座標後按 Enter..."
+            spellcheck="false"
+          />
+          <button type="submit" class="btn-enter">Enter</button>
+          <button type="button" id="btnCancelCmd" class="btn-esc">ESC</button>
+        </form>
+      </div>
+
+      <!-- 底部狀態列（F3 物件鎖點、F7 格線、F8 正交） -->
+      <footer class="statusbar">
+        <span class="coord-readout" id="coordReadout">座標：0.00, 0.00 mm</span>
+        <div class="status-toggles">
+          <button type="button" id="toggleGrid" class="status-btn on" title="顯示/隱藏工程格線 (F7)">格線 F7</button>
+          <button type="button" id="toggleOrtho" class="status-btn on" title="強制水平或垂直繪圖 (F8)">正交 F8</button>
+          <button type="button" id="toggleOsnap" class="status-btn on" title="自動磁吸端點、中點、圓心、交點 (F3)">物件鎖點 F3</button>
+        </div>
+      </footer>
+    </section>
+
+    <!-- 右側高一新生步驟引導面板 -->
+    <aside class="guide-panel">
+      <div class="guide-header">
+        <div class="step-meta">
+          <span class="step-badge" id="stepCounter">步驟 1 / 5</span>
+          <span class="lesson-tag" id="lessonBadge">零基礎熱身</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <div class="guide-body">
+        <h2 id="stepTitle">載入中...</h2>
+        <p class="step-goal" id="stepGoal"></p>
+
+        <div class="card">
+          <div class="card-title">操作步驟（Mechanical 原生指令）</div>
+          <ol class="step-actions" id="stepActions"></ol>
+          <div class="step-quick-wrap" id="stepQuickWrap" hidden>
+            <button type="button" id="btnStepQuickDialog" class="btn-quick-dialog">⚙ 開啟本步驟 AutoCAD 設定視窗</button>
+          </div>
+        </div>
+
+        <div class="card card-tip" id="stepTipCard">
+          <div class="card-title">觀念小補帖</div>
+          <p id="stepTip"></p>
+        </div>
+
+        <!-- 防呆診斷回饋區塊 -->
+        <div class="feedback-box" id="feedbackBox" hidden>
+          <div class="feedback-title" id="feedbackTitle">提示</div>
+          <p id="feedbackText"></p>
+        </div>
+
+        <!-- 評審配分提醒卡 -->
+        <div class="card card-rubric" id="rubricCard" hidden>
+          <div class="card-title">勞動部 20800-113301 官方評審重點</div>
+          <ul id="rubricList"></ul>
+        </div>
+      </div>
+
+      <div class="guide-footer">
+        <button type="button" id="btnAutoStep" class="btn-secondary" title="播放老師虛擬滑鼠＋語音逐步示範這一步">▶ 語音示範</button>
+        <button type="button" id="btnResetStep" class="btn-ghost" title="重新開始本單元">重設</button>
+        <button type="button" id="btnNextStep" class="btn-primary" disabled>下一步 →</button>
+      </div>
+    </aside>
+  </main>
+
+  <!-- 老師示範專用：虛擬滑鼠游標與點擊水波紋（浮動於最上層，不攔截滑鼠事件） -->
+  <div id="demoCursor" class="demo-cursor" hidden aria-hidden="true">
+    <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+      <path d="M3 2L24 12.5L14.5 15.2L11.5 25L3 2Z" fill="#facc15" stroke="#0f172a" stroke-width="2" stroke-linejoin="round"/>
+    </svg>
+    <span class="demo-cursor-tag">老師示範</span>
+  </div>
+  <div id="demoRipple" class="demo-ripple" hidden aria-hidden="true"></div>
+
+  <script src="js/cad-engine.js"></script>
+  <script src="js/acad-dialogs.js"></script>
+  <script src="js/commands.js"></script>
+  <script src="js/lessons/lesson-0-prework.js"></script>
+  <script src="js/lessons/lesson-0-basics.js"></script>
+  <script src="js/lessons/lesson-113301-1.js"></script>
+  <script src="js/lessons/lesson-113301-left.js"></script>
+  <script src="js/lessons/lesson-113301-front.js"></script>
+  <script src="js/audio-manifest.js"></script>
+  <script src="js/demo-scripts.js"></script>
+  <script src="js/demo-player.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

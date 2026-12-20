@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 514" width="1000" height="514" font-family='"Microsoft JhengHei", "Noto Sans TC", "Segoe UI", sans-serif'>
+  <defs>
+    <filter id="shadow" x="-6%" y="-6%" width="115%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 2 L 10 5 L 0 8 z" fill="#16a34a"/>
+    </marker>
+    <linearGradient id="winTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="514" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  
+    <text x="24" y="34" fill="#0f172a" font-size="17" font-weight="800">單元 0-2｜標題欄 140 × 24 幾何偏移、修剪與線粗分層 4 步驟工程圖解</text>
+    <text x="24" y="54" fill="#475569" font-size="12.5">原著步驟：陳添財 老師（完全對應講義 P1~P4、Q1~Q4、R1~R8、T1 修剪合併與 0 / dim 圖層分配）</text>
+
+    <!-- 步驟 A：分解 + 偏移 24 / 140 + 修剪 -->
+    
+      <rect x="24" y="70" width="466" height="204" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.4" filter="url(#shadow)"/>
+      <rect x="24" y="70" width="466" height="32" rx="8" fill="#1e293b"/>
+      <text x="38" y="91" fill="#fde047" font-size="13" font-weight="800">步驟 A：分解圖框 (X) → 偏移 24 / 140 (O) → 修剪 (TR)</text>
+      
+      <!-- 藍色圖框右下角 -->
+      <line x1="56" y1="238" x2="452" y2="238" stroke="#38bdf8" stroke-width="3.2"/>
+      <line x1="452" y1="112" x2="452" y2="238" stroke="#38bdf8" stroke-width="3.2"/>
+      <!-- 被修剪掉的虛線延伸段 -->
+      <line x1="56" y1="178" x2="102" y2="178" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="5,4"/>
+      <line x1="102" y1="112" x2="102" y2="178" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="5,4"/>
+      <text x="64" y="168" fill="#fca5a5" font-size="11">✕ TR 修剪掉</text>
+      <text x="110" y="130" fill="#fca5a5" font-size="11">✕ TR 修剪掉</text>
+      <!-- 保留的 140x24 標題欄外框 -->
+      <line x1="102" y1="178" x2="452" y2="178" stroke="#ffffff" stroke-width="2.6"/>
+      <line x1="102" y1="178" x2="102" y2="238" stroke="#ffffff" stroke-width="2.6"/>
+      <!-- 偏移箭頭標註 -->
+      <path d="M 310 234 L 310 183" stroke="#4ade80" stroke-width="2" marker-end="url(#arrDim)"/>
+      <rect x="318" y="188" width="116" height="22" rx="4" fill="#0f172a" opacity="0.92"/>
+      <text x="322" y="203" fill="#4ade80" font-size="12" font-weight="800">偏移 24 (P1→P2)</text>
+      <path d="M 446 225 L 110 225" stroke="#facc15" stroke-width="1.6" stroke-dasharray="4,3" marker-end="url(#arrDim)"/>
+      <text x="210" y="166" fill="#fde047" font-size="12" font-weight="800">偏移 140 (P3→P4)</text>
+      <text x="44" y="262" fill="#cbd5e1" font-size="11.5">※ 必須先按 x 分解矩形，偏移才不會整圈縮進去！</text>
+    
+    
+
+    <!-- 步驟 B：z w 放大 + 水平偏移 8 兩次 -->
+    
+      <rect x="510" y="70" width="466" height="204" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.4" filter="url(#shadow)"/>
+      <rect x="510" y="70" width="466" height="32" rx="8" fill="#1e293b"/>
+      <text x="524" y="91" fill="#fde047" font-size="13" font-weight="800">步驟 B：視窗放大 (Z → W) ＋ 水平偏移 8 兩次（切 3 列）</text>
+      
+      <rect x="568" y="140" width="350" height="60" fill="none" stroke="#38bdf8" stroke-width="2.6"/>
+      <line x1="568" y1="140" x2="918" y2="140" stroke="#ffffff" stroke-width="2.6"/>
+      <line x1="568" y1="140" x2="568" y2="200" stroke="#ffffff" stroke-width="2.6"/>
+      <!-- 兩條水平內線 -->
+      <line x1="568" y1="160" x2="918" y2="160" stroke="#4ade80" stroke-width="2"/>
+      <line x1="568" y1="180" x2="918" y2="180" stroke="#4ade80" stroke-width="2"/>
+      <!-- 偏移標註 -->
+      <text x="536" y="155" fill="#4ade80" font-size="12" font-weight="800">8</text>
+      <text x="536" y="175" fill="#4ade80" font-size="12" font-weight="800">8</text>
+      <text x="536" y="195" fill="#4ade80" font-size="12" font-weight="800">8</text>
+      <text x="742" y="154" fill="#cbd5e1" font-size="11.5" text-anchor="middle">第 1 列（高 8）← Q1→Q2 往下偏 8</text>
+      <text x="742" y="174" fill="#cbd5e1" font-size="11.5" text-anchor="middle">第 2 列（高 8）← Q3→Q4 再往下偏 8</text>
+      <text x="742" y="194" fill="#cbd5e1" font-size="11.5" text-anchor="middle">第 3 列（高 8）</text>
+      <text x="532" y="246" fill="#cbd5e1" font-size="11.5">指令：o ↵ → 8 ↵ → 點上緣往下偏兩次（總高 8×3 = 24mm）</text>
+    
+    
+
+    <!-- 步驟 C：垂直偏移 45 / 15 / 20 / 20 -->
+    
+      <rect x="24" y="290" width="466" height="204" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.4" filter="url(#shadow)"/>
+      <rect x="24" y="290" width="466" height="32" rx="8" fill="#1e293b"/>
+      <text x="38" y="311" fill="#fde047" font-size="13" font-weight="800">步驟 C：垂直偏移 45 → 15 → 20 → 20（右餘 40，共 5 欄）</text>
+      
+      <rect x="82" y="356" width="350" height="60" fill="none" stroke="#38bdf8" stroke-width="2.6"/>
+      <line x1="82" y1="356" x2="432" y2="356" stroke="#ffffff" stroke-width="2.6"/>
+      <line x1="82" y1="356" x2="82" y2="416" stroke="#ffffff" stroke-width="2.6"/>
+      <line x1="82" y1="376" x2="432" y2="376" stroke="#4ade80" stroke-width="1.4"/>
+      <line x1="82" y1="396" x2="432" y2="396" stroke="#4ade80" stroke-width="1.4"/>
+      <!-- 垂直分隔線 x=45, 60, 80, 100 -->
+      <line x1="194.5" y1="356" x2="194.5" y2="416" stroke="#fde047" stroke-width="2"/><line x1="232" y1="356" x2="232" y2="416" stroke="#fde047" stroke-width="2"/><line x1="282" y1="356" x2="282" y2="416" stroke="#fde047" stroke-width="2"/><line x1="332" y1="356" x2="332" y2="416" stroke="#fde047" stroke-width="2"/>
+      <!-- 寬度標註 -->
+      <text x="138.25" y="348" fill="#fde047" font-size="12" font-weight="800" text-anchor="middle">45</text><text x="213.25" y="348" fill="#fde047" font-size="12" font-weight="800" text-anchor="middle">15</text><text x="257" y="348" fill="#fde047" font-size="12" font-weight="800" text-anchor="middle">20</text><text x="307" y="348" fill="#fde047" font-size="12" font-weight="800" text-anchor="middle">20</text><text x="382" y="348" fill="#fde047" font-size="12" font-weight="800" text-anchor="middle">40 (剩餘)</text>
+      <text x="82" y="454" fill="#cbd5e1" font-size="11.5">驗算總寬：45 + 15 + 20 + 20 + 40 = 140 mm（精準吻合！）</text>
+    
+    
+
+    <!-- 步驟 D：TR 剪除 T1 合併左下格 ＋ 圖層線粗分層 -->
+    
+      <rect x="510" y="290" width="466" height="204" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1.4" filter="url(#shadow)"/>
+      <rect x="510" y="290" width="466" height="32" rx="8" fill="#1e293b"/>
+      <text x="524" y="311" fill="#fde047" font-size="13" font-weight="800">步驟 D：修剪 T1 合併左下格 ＋ 設 0 層粗線 / dim 層細線</text>
+      
+      <!-- bod 圖框右、下邊 -->
+      <line x1="568" y1="416" x2="918" y2="416" stroke="#38bdf8" stroke-width="4.2"/>
+      <line x1="918" y1="356" x2="918" y2="416" stroke="#38bdf8" stroke-width="4.2"/>
+      <!-- 0 層粗線 (0.50mm 白)：上外框、左外框、第 1/2 欄分隔線 -->
+      <line x1="568" y1="356" x2="918" y2="356" stroke="#ffffff" stroke-width="3.2"/>
+      <line x1="568" y1="356" x2="568" y2="416" stroke="#ffffff" stroke-width="3.2"/>
+      <line x1="680.5" y1="356" x2="680.5" y2="416" stroke="#ffffff" stroke-width="3.2"/>
+      <!-- dim 層細線 (0.18mm 綠) -->
+      <line x1="568" y1="376" x2="918" y2="376" stroke="#4ade80" stroke-width="1.3"/>
+      <line x1="680.5" y1="396" x2="918" y2="396" stroke="#4ade80" stroke-width="1.3"/>
+      <!-- T1 被修剪處標記 -->
+      <line x1="572" y1="396" x2="676.5" y2="396" stroke="#ef4444" stroke-width="1.6" stroke-dasharray="4,3"/>
+      <rect x="578.25" y="387" width="92" height="18" rx="4" fill="#0f172a" stroke="#ef4444" stroke-width="1"/>
+      <text x="624.25" y="400" fill="#fca5a5" font-size="10.5" font-weight="800" text-anchor="middle">✕ T1 剪除合併</text>
+      <line x1="718" y1="356" x2="718" y2="416" stroke="#4ade80" stroke-width="1.3"/><line x1="768" y1="356" x2="768" y2="416" stroke="#4ade80" stroke-width="1.3"/><line x1="818" y1="356" x2="818" y2="416" stroke="#4ade80" stroke-width="1.3"/>
+
+      <!-- 圖例 -->
+      <line x1="532" y1="448" x2="562" y2="448" stroke="#38bdf8" stroke-width="4.2"/>
+      <text x="570" y="452" fill="#7dd3fc" font-size="11.5">bod 0.70mm</text>
+      <line x1="666" y1="448" x2="696" y2="448" stroke="#ffffff" stroke-width="3.2"/>
+      <text x="704" y="452" fill="#f8fafc" font-size="11.5">0 層 0.50mm</text>
+      <line x1="798" y1="448" x2="828" y2="448" stroke="#4ade80" stroke-width="1.4"/>
+      <text x="836" y="452" fill="#86efac" font-size="11.5">dim 0.18mm</text>
+    
+    
+  
+</svg>

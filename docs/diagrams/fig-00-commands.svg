@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 404" width="1000" height="404" font-family='"Microsoft JhengHei", "Noto Sans TC", "Segoe UI", sans-serif'>
+  <defs>
+    <filter id="shadow" x="-6%" y="-6%" width="115%" height="118%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#0f172a" flood-opacity="0.16"/>
+    </filter>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrDim" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 2 L 10 5 L 0 8 z" fill="#16a34a"/>
+    </marker>
+    <linearGradient id="winTitle" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="404" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  
+    <text x="24" y="34" fill="#0f172a" font-size="17" font-weight="800">單元 0-0｜AutoCAD 丙級檢定必背精簡指令速查圖（作者：陳添財 老師）</text>
+    <text x="24" y="54" fill="#475569" font-size="12.5">熟背精簡縮寫直接從鍵盤輸入＋空白鍵／右鍵執行，繪圖速度提升一倍以上</text>
+    
+      <rect x="24" y="68" width="308" height="316" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3" filter="url(#shadow)"/>
+      <path d="M 24 76 Q 24 68 32 68 L 324 68 Q 332 68 332 76 L 332 100 L 24 100 Z" fill="#0284c7"/>
+      <text x="38" y="89" fill="#ffffff" font-size="13.5" font-weight="700">繪製指令（Draw）</text>
+      
+          <rect x="36" y="110" width="78" height="21" rx="4" fill="#e0f2fe"/>
+          <text x="75" y="124.5" fill="#0284c7" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">L</text>
+          <text x="124" y="125" fill="#1e293b" font-size="12.5" font-weight="600">直線 LINE</text>
+        
+          <rect x="36" y="136.5" width="78" height="21" rx="4" fill="#e0f2fe"/>
+          <text x="75" y="151" fill="#0284c7" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">XL</text>
+          <text x="124" y="151.5" fill="#1e293b" font-size="12.5" font-weight="600">建構線 XLINE</text>
+        
+          <rect x="36" y="163" width="78" height="21" rx="4" fill="#e0f2fe"/>
+          <text x="75" y="177.5" fill="#0284c7" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">PL</text>
+          <text x="124" y="178" fill="#1e293b" font-size="12.5" font-weight="600">聚合線 PLINE</text>
+        
+          <rect x="36" y="189.5" width="78" height="21" rx="4" fill="#e0f2fe"/>
+          <text x="75" y="204" fill="#0284c7" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">REC</text>
+          <text x="124" y="204.5" fill="#1e293b" font-size="12.5" font-weight="600">矩形 RECTANGLE</text>
+        
+          <rect x="36" y="216" width="78" height="21" rx="4" fill="#e0f2fe"/>
+          <text x="75" y="230.5" fill="#0284c7" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">POL</text>
+          <text x="124" y="231" fill="#1e293b" font-size="12.5" font-weight="600">多邊形 POLYGON</text>
+        
+          <rect x="36" y="242.5" width="78" height="21" rx="4" fill="#e0f2fe"/>
+          <text x="75" y="257" fill="#0284c7" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">C</text>
+          <text x="124" y="257.5" fill="#1e293b" font-size="12.5" font-weight="600">圓 CIRCLE</text>
+        
+          <rect x="36" y="269" width="78" height="21" rx="4" fill="#e0f2fe"/>
+          <text x="75" y="283.5" fill="#0284c7" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">A</text>
+          <text x="124" y="284" fill="#1e293b" font-size="12.5" font-weight="600">圓弧 ARC</text>
+        
+          <rect x="36" y="295.5" width="78" height="21" rx="4" fill="#e0f2fe"/>
+          <text x="75" y="310" fill="#0284c7" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">DO</text>
+          <text x="124" y="310.5" fill="#1e293b" font-size="12.5" font-weight="600">環 DONUT</text>
+        
+          <rect x="36" y="322" width="78" height="21" rx="4" fill="#e0f2fe"/>
+          <text x="75" y="336.5" fill="#0284c7" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">SPL</text>
+          <text x="124" y="337" fill="#1e293b" font-size="12.5" font-weight="600">雲形線 SPLINE</text>
+        
+          <rect x="36" y="348.5" width="78" height="21" rx="4" fill="#e0f2fe"/>
+          <text x="75" y="363" fill="#0284c7" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">BH / H</text>
+          <text x="124" y="363.5" fill="#1e293b" font-size="12.5" font-weight="600">剖面線 BHATCH</text>
+        
+    
+      <rect x="346" y="68" width="308" height="316" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3" filter="url(#shadow)"/>
+      <path d="M 346 76 Q 346 68 354 68 L 646 68 Q 654 68 654 76 L 654 100 L 346 100 Z" fill="#7c3aed"/>
+      <text x="360" y="89" fill="#ffffff" font-size="13.5" font-weight="700">修改指令（Modify）</text>
+      
+          <rect x="358" y="110" width="78" height="21" rx="4" fill="#ede9fe"/>
+          <text x="397" y="124.5" fill="#7c3aed" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">E</text>
+          <text x="446" y="125" fill="#1e293b" font-size="12.5" font-weight="600">刪除 ERASE</text>
+        
+          <rect x="358" y="136.5" width="78" height="21" rx="4" fill="#ede9fe"/>
+          <text x="397" y="151" fill="#7c3aed" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">CO</text>
+          <text x="446" y="151.5" fill="#1e293b" font-size="12.5" font-weight="600">複製 COPY</text>
+        
+          <rect x="358" y="163" width="78" height="21" rx="4" fill="#ede9fe"/>
+          <text x="397" y="177.5" fill="#7c3aed" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">M</text>
+          <text x="446" y="178" fill="#1e293b" font-size="12.5" font-weight="600">移動 MOVE</text>
+        
+          <rect x="358" y="189.5" width="78" height="21" rx="4" fill="#ede9fe"/>
+          <text x="397" y="204" fill="#7c3aed" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">RO</text>
+          <text x="446" y="204.5" fill="#1e293b" font-size="12.5" font-weight="600">旋轉 ROTATE</text>
+        
+          <rect x="358" y="216" width="78" height="21" rx="4" fill="#ede9fe"/>
+          <text x="397" y="230.5" fill="#7c3aed" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">MI</text>
+          <text x="446" y="231" fill="#1e293b" font-size="12.5" font-weight="600">鏡射 MIRROR</text>
+        
+          <rect x="358" y="242.5" width="78" height="21" rx="4" fill="#ede9fe"/>
+          <text x="397" y="257" fill="#7c3aed" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">O</text>
+          <text x="446" y="257.5" fill="#1e293b" font-size="12.5" font-weight="600">偏移 OFFSET</text>
+        
+          <rect x="358" y="269" width="78" height="21" rx="4" fill="#ede9fe"/>
+          <text x="397" y="283.5" fill="#7c3aed" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">AR</text>
+          <text x="446" y="284" fill="#1e293b" font-size="12.5" font-weight="600">陣列 ARRAY</text>
+        
+          <rect x="358" y="295.5" width="78" height="21" rx="4" fill="#ede9fe"/>
+          <text x="397" y="310" fill="#7c3aed" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">TR / EX</text>
+          <text x="446" y="310.5" fill="#1e293b" font-size="12.5" font-weight="600">修剪 / 延伸</text>
+        
+          <rect x="358" y="322" width="78" height="21" rx="4" fill="#ede9fe"/>
+          <text x="397" y="336.5" fill="#7c3aed" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">F / CHA</text>
+          <text x="446" y="337" fill="#1e293b" font-size="12.5" font-weight="600">圓角 / 倒角</text>
+        
+          <rect x="358" y="348.5" width="78" height="21" rx="4" fill="#ede9fe"/>
+          <text x="397" y="363" fill="#7c3aed" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">X</text>
+          <text x="446" y="363.5" fill="#1e293b" font-size="12.5" font-weight="600">炸開分解 EXPLODE</text>
+        
+    
+      <rect x="668" y="68" width="308" height="316" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.3" filter="url(#shadow)"/>
+      <path d="M 668 76 Q 668 68 676 68 L 968 68 Q 976 68 976 76 L 976 100 L 668 100 Z" fill="#15803d"/>
+      <text x="682" y="89" fill="#ffffff" font-size="13.5" font-weight="700">註解・管理・檢視</text>
+      
+          <rect x="680" y="110" width="78" height="21" rx="4" fill="#dcfce7"/>
+          <text x="719" y="124.5" fill="#15803d" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">DT / T</text>
+          <text x="768" y="125" fill="#1e293b" font-size="12.5" font-weight="600">單行 / 多行文字</text>
+        
+          <rect x="680" y="136.5" width="78" height="21" rx="4" fill="#dcfce7"/>
+          <text x="719" y="151" fill="#15803d" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">D</text>
+          <text x="768" y="151.5" fill="#1e293b" font-size="12.5" font-weight="600">標註型式 DIMSTYLE</text>
+        
+          <rect x="680" y="163" width="78" height="21" rx="4" fill="#dcfce7"/>
+          <text x="719" y="177.5" fill="#15803d" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">ST</text>
+          <text x="768" y="178" fill="#1e293b" font-size="12.5" font-weight="600">文字型式 STYLE</text>
+        
+          <rect x="680" y="189.5" width="78" height="21" rx="4" fill="#dcfce7"/>
+          <text x="719" y="204" fill="#15803d" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">LA</text>
+          <text x="768" y="204.5" fill="#1e293b" font-size="12.5" font-weight="600">圖層管理 LAYER</text>
+        
+          <rect x="680" y="216" width="78" height="21" rx="4" fill="#dcfce7"/>
+          <text x="719" y="230.5" fill="#15803d" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">LT / -LT</text>
+          <text x="768" y="231" fill="#1e293b" font-size="12.5" font-weight="600">載入 / 建立線型</text>
+        
+          <rect x="680" y="242.5" width="78" height="21" rx="4" fill="#dcfce7"/>
+          <text x="719" y="257" fill="#15803d" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">B / I / W</text>
+          <text x="768" y="257.5" fill="#1e293b" font-size="12.5" font-weight="600">圖塊 / 插入 / 輸出</text>
+        
+          <rect x="680" y="269" width="78" height="21" rx="4" fill="#dcfce7"/>
+          <text x="719" y="283.5" fill="#15803d" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">DI / LI</text>
+          <text x="768" y="284" fill="#1e293b" font-size="12.5" font-weight="600">距離 / 列示性質</text>
+        
+          <rect x="680" y="295.5" width="78" height="21" rx="4" fill="#dcfce7"/>
+          <text x="719" y="310" fill="#15803d" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">P / Z</text>
+          <text x="768" y="310.5" fill="#1e293b" font-size="12.5" font-weight="600">平移 / 縮放 ZOOM</text>
+        
+          <rect x="680" y="322" width="78" height="21" rx="4" fill="#dcfce7"/>
+          <text x="719" y="336.5" fill="#15803d" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">U</text>
+          <text x="768" y="337" fill="#1e293b" font-size="12.5" font-weight="600">復原 UNDO</text>
+        
+          <rect x="680" y="348.5" width="78" height="21" rx="4" fill="#dcfce7"/>
+          <text x="719" y="363" fill="#15803d" font-size="12" font-weight="800" font-family='"Cascadia Code", Consolas, monospace' text-anchor="middle">SAVETIME</text>
+          <text x="768" y="363.5" fill="#1e293b" font-size="12.5" font-weight="600">自動儲存間隔 (5)</text>
+        
+    
+  
+</svg>
