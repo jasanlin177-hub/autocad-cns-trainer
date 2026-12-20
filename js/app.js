@@ -44,7 +44,8 @@
 
   const elStepCounter = document.getElementById('stepCounter');
   const elLessonBadge = document.getElementById('lessonBadge');
-  const elProgressFill = document.getElementById('progressFill');
+  const elStepSlider = document.getElementById('stepSlider');
+  const elStepTicks = document.getElementById('stepTicks');
   const elStepTitle = document.getElementById('stepTitle');
   const elStepGoal = document.getElementById('stepGoal');
   const elStepActions = document.getElementById('stepActions');
@@ -257,9 +258,54 @@
 
   function updateProgressBar() {
     const total = getLesson().steps.length;
-    const completed = state.stepIndex + (state.stepPassed ? 1 : 0);
-    const pct = Math.round((completed / total) * 100);
-    elProgressFill.style.width = pct + '%';
+    if (elStepSlider) {
+      elStepSlider.min = '1';
+      elStepSlider.max = String(total);
+      elStepSlider.value = String(state.stepIndex + 1);
+      const pct = total > 1 ? Math.round((state.stepIndex / (total - 1)) * 100) : 100;
+      elStepSlider.style.setProperty('--pct', pct + '%');
+    }
+    if (elStepTicks) {
+      elStepTicks.innerHTML = '';
+      for (let i = 0; i < total; i++) {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'step-tick' + (i === state.stepIndex ? ' active' : (i < state.stepIndex ? ' done' : ''));
+        btn.textContent = String(i + 1);
+        btn.title = getLesson().steps[i].title;
+        btn.addEventListener('click', () => jumpToStep(i));
+        elStepTicks.appendChild(btn);
+      }
+    }
+  }
+
+  // 透過滑桿或步驟數字自由跳轉，並自動同步前序步驟的標準畫布狀態
+  function jumpToStep(targetIndex) {
+    const lesson = getLesson();
+    const clamped = Math.max(0, Math.min(lesson.steps.length - 1, targetIndex));
+    if (clamped === state.stepIndex && !demoPlayer.isPlaying && !dialogMgr.isOpen()) return;
+
+    demoPlayer.stop();
+    dialogMgr.close();
+    cmdMgr.cancel(true);
+
+    engine.entities = [];
+    engine.undoStack = [];
+    engine.previewEntities = [];
+    state.stepFlags = {};
+    state.stepPassed = false;
+    engine.fitView(lesson.initialBounds);
+
+    const ctx = getCtx();
+    for (let i = 0; i < clamped; i++) {
+      const prevStep = lesson.steps[i];
+      if (typeof prevStep.onEnter === 'function') prevStep.onEnter(engine, ctx);
+      if (typeof prevStep.autoComplete === 'function') prevStep.autoComplete(engine, ctx);
+    }
+
+    state.stepIndex = clamped;
+    renderStepUI();
+    appendLog(`已切換至「步驟 ${clamped + 1} / ${lesson.steps.length}：${getStep().title}」${clamped > 0 ? '（已自動補齊前序圖形）' : ''}`, 'cmd');
   }
 
   function renderStepUI() {
@@ -467,6 +513,13 @@
   elSpeechRate.addEventListener('change', () => {
     demoPlayer.setSpeechRate(Number(elSpeechRate.value));
   });
+
+  // 步驟滑桿即時拖曳切換
+  if (elStepSlider) {
+    elStepSlider.addEventListener('input', () => {
+      jumpToStep(Number(elStepSlider.value) - 1);
+    });
+  }
 
   // 單元切換、變更設計 X / Y 切換、引導模式切換
   elLessonSelect.addEventListener('change', () => loadLesson(elLessonSelect.value));

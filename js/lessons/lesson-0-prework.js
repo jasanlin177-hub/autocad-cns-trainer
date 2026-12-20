@@ -87,7 +87,7 @@
           '點選最下方 <code>選項(O)...</code> → 切換到 <code>使用者偏好</code> 分頁 → 點 <code>右鍵自訂(I)...</code>。',
           '勾選 <strong>「打開對時間敏感的滑鼠右鍵功能(T)」</strong>，確認持續時間為 <code>250</code> 毫秒 → 點 <code>套用並關閉</code> → 點 <code>確定</code>！'
         ],
-        tip: '點右下角「▶ 語音示範」，老師會用虛擬滑鼠帶你一步步點開快顯選單、切換分頁並完成勾選！',
+        tip: '點上方「▶ 語音示範」，老師會用虛擬滑鼠帶你一步步點開快顯選單、切換分頁並完成勾選！',
         guides: () => ({ entities: [], targets: [] }),
         check: (engine, ctx, lastAction) => {
           if (hasFlag(ctx, lastAction, 'RIGHT_CLICK_SETUP')) {
@@ -185,7 +185,7 @@
         check: (engine, ctx, lastAction) => {
           const act = (lastAction && lastAction.type === 'SAVETIME') ? lastAction : (ctx && ctx.stepFlags && ctx.stepFlags.SAVETIME);
           if (act && act.value === 5) {
-            return { passed: true, feedbackType: 'ok', feedbackTitle: '🎉 單元 0-0 完成！', feedbackText: '已設定 SAVETIME = 5 分鐘！點右下角進入「單元 0-1：CNS 繪圖環境設定」。' };
+            return { passed: true, feedbackType: 'ok', feedbackTitle: '🎉 單元 0-0 完成！', feedbackText: '已設定 SAVETIME = 5 分鐘！點上方「進入單元 0-1」繼續學習。' };
           }
           if (act && act.value !== 5) {
             return { passed: false, feedbackType: 'warn', feedbackTitle: `目前設為 ${act.value} 分鐘`, feedbackText: '依陳添財老師講義 p06 建議，請輸入 savetime → 5！' };
@@ -374,7 +374,7 @@
         guides: () => ({ entities: [], targets: [] }),
         check: (engine, ctx, lastAction) => {
           if (hasFlag(ctx, lastAction, 'UNITS_SETUP')) {
-            return { passed: true, feedbackType: 'ok', feedbackTitle: '🎉 單元 0-1 CNS 繪圖環境設定完成！', feedbackText: '點右下角進入「單元 0-2：繪製 A3 圖框及標題欄」！' };
+            return { passed: true, feedbackType: 'ok', feedbackTitle: '🎉 單元 0-1 CNS 繪圖環境設定完成！', feedbackText: '點上方按鈕進入「單元 0-2：繪製 A3 圖框及標題欄」！' };
           }
           return { passed: false };
         },
@@ -584,7 +584,7 @@
           const hasText = engine.entities.some(e => e.type === 'text' && e.text.includes('B. 電腦畫'));
           if (hasText || hasFlag(ctx, lastAction, 'MTEXT_TITLEBLOCK') || hasFlag(ctx, lastAction, 'TRIM')) {
             if (!hasText) Lesson02.steps[4].autoComplete(engine);
-            return { passed: true, feedbackType: 'ok', feedbackTitle: '🎉 單元 0-2 A3 圖框與標題欄完成！', feedbackText: '標準 A3 圖框＋140×24 標題欄已經完成！點右下角進入「單元 0-3」存成基準圖稿檔 cns.dwg！' };
+            return { passed: true, feedbackType: 'ok', feedbackTitle: '🎉 單元 0-2 A3 圖框與標題欄完成！', feedbackText: '標準 A3 圖框＋140×24 標題欄已經完成！點上方按鈕進入「單元 0-3」存成基準圖稿檔 cns.dwg！' };
           }
           return { passed: false };
         },
@@ -686,7 +686,7 @@
           const act = (lastAction && lastAction.type === 'SAVEAS') ? lastAction : (ctx && ctx.stepFlags && ctx.stepFlags.SAVEAS);
           if (act && /-2$/i.test(act.filename)) {
             if (!engine.entities.some(e => e.meta && e.meta.u03 === 's3')) Lesson03.steps[2].autoComplete(engine);
-            return { passed: true, feedbackType: 'ok', feedbackTitle: '🏆 前置作業 0-0 ～ 0-3 全部通關！', feedbackText: '點右下角「進入 基礎實作熱身 →」開始練繪圖手感與 20800-113301-1 丙級真題！' };
+            return { passed: true, feedbackType: 'ok', feedbackTitle: '🏆 前置作業 0-0 ～ 0-3 全部通關！', feedbackText: '點上方「進入 基礎實作熱身 →」開始練繪圖手感與 20800-113301-1 丙級真題！' };
           }
           return { passed: false };
         },

@@ -548,7 +548,7 @@
           passed: true,
           feedbackType: 'ok',
           feedbackTitle: '🏆 20800-113301-1 左側視圖（全剖）檢核通過！',
-          feedbackText: '點右下角按鈕可直接進入「單元 3：零件 1 前視圖實戰」！'
+          feedbackText: '點上方按鈕可直接進入「單元 3：零件 1 前視圖實戰」！'
         }),
         autoComplete: () => {}
       }

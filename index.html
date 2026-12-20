@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AutoCAD Mechanical 2027 互動教學模擬器 — 20800-113301-1 三視圖</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23dc2626'/%3E%3Ctext x='16' y='21' fill='%23fff' font-size='14' font-weight='800' font-family='sans-serif' text-anchor='middle'%3EAM%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -235,8 +236,19 @@
           <span class="step-badge" id="stepCounter">步驟 1 / 5</span>
           <span class="lesson-tag" id="lessonBadge">零基礎熱身</span>
         </div>
-        <div class="progress-track">
-          <div class="progress-fill" id="progressFill" style="width: 0%"></div>
+        <div class="step-slider-wrap">
+          <input
+            type="range"
+            id="stepSlider"
+            class="step-slider"
+            min="1"
+            max="5"
+            step="1"
+            value="1"
+            aria-label="拖曳快速選擇步驟"
+            title="左右拖曳滑桿或點擊數字，快速切換步驟並自動同步畫布進度"
+          />
+          <div class="step-ticks" id="stepTicks"></div>
         </div>
       </div>
 
