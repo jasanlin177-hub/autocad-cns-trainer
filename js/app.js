@@ -245,7 +245,7 @@
         if (isLast) {
           showToast('🏆 本單元已全部完成！');
         } else {
-          showToast('✓ 這一步已完成！請按右下角「下一步」');
+          showToast('✓ 這一步已完成！請按上方「下一步」');
         }
       }
       updateProgressBar();
@@ -348,7 +348,7 @@
     elCmdLog.innerHTML = '';
     const lesson = getLesson();
     appendLog(`=== 已載入 ${lesson.title} ===`, 'cmd');
-    appendLog('提示：點右下角「▶ 語音示範」可看老師滑鼠移動＋語音一步步帶你畫！', 'muted');
+    appendLog('提示：點上方「▶ 語音示範」可看老師滑鼠移動＋語音一步步帶你畫！', 'muted');
     renderStepUI();
     engine.fitView(lesson.initialBounds);
   }
